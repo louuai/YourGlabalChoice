@@ -1,0 +1,258 @@
+/** One-shot: adds the `apply` namespace to all four locales. */
+import { readFileSync, writeFileSync } from 'node:fs';
+
+const B = {
+  en: {
+    title: 'Apply to study in Bukhara',
+    subtitle:
+      'One application. Tell us who you are, choose your program, and attach your documents — Your Choice Global reviews everything and guides you through admission.',
+    steps: { personal: 'Your details', program: 'Program', documents: 'Documents', review: 'Review' },
+    nav: { back: 'Back', next: 'Continue', submit: 'Submit application' },
+    personal: {
+      title: 'Your details',
+      help: 'We use these to contact you about your application. Nothing is published.',
+      fullName: 'Full name',
+      email: 'Email address',
+      phone: 'Phone number',
+      nationality: 'Nationality',
+      nationalityHint: 'Two-letter country code, for example MA, NG or IN.',
+    },
+    program: {
+      title: 'Education and program',
+      backgroundLabel: 'Your academic situation',
+      backgroundHelp: 'This decides which documents we need from you.',
+      programLabel: 'Program',
+      noPrograms: 'No program is open for applications right now. Please check back shortly.',
+      years: '{years} years',
+    },
+    documents: {
+      title: 'Your documents',
+      help: 'PDF or image, up to {max} MB each. Clear scans are reviewed faster.',
+      required: 'Required',
+      optional: 'Optional',
+      choose: 'Choose file',
+      replace: 'Replace',
+      remove: 'Remove',
+    },
+    review: {
+      title: 'Review and submit',
+      documents: 'Documents',
+      missing: 'Still needed',
+      blocked: 'Attach the following before submitting: {documents}.',
+    },
+    success: {
+      title: 'Application submitted',
+      body: 'Thank you. Your application has been received and is now with the Your Choice Global admissions team.',
+      reference: 'Your application reference',
+      step1: 'We verify each of your documents and contact you if anything needs replacing.',
+      step2: 'Once your file is complete, an admissions officer reviews it and records a decision.',
+      step3: 'If you are admitted, we prepare your official admission letter and guide you to arrival.',
+      backHome: 'Back to the site',
+    },
+    errors: {
+      invalidInput: 'Some details are missing or incorrect. Please check the form.',
+      selectBackground: 'Choose your academic situation.',
+      selectProgram: 'Choose a program.',
+      emptyFile: 'That file is empty. Choose the document again.',
+      tooLarge: 'That file is larger than {max} MB.',
+      unsupportedFile: 'Use a PDF or an image (JPEG, PNG or WebP).',
+      documentsMissing: 'Some required documents are missing.',
+      programUnavailable: 'That program is no longer open for applications.',
+      storageUnavailable:
+        'Your documents could not be stored. Please try again shortly, or contact us.',
+      unknown: 'Your application could not be submitted. Please try again.',
+    },
+  },
+
+  fr: {
+    title: 'Candidater pour étudier à Boukhara',
+    subtitle:
+      "Une seule candidature. Dites-nous qui vous êtes, choisissez votre programme et joignez vos documents — Your Choice Global examine l'ensemble et vous accompagne jusqu'à l'admission.",
+    steps: { personal: 'Vos informations', program: 'Programme', documents: 'Documents', review: 'Vérification' },
+    nav: { back: 'Retour', next: 'Continuer', submit: 'Envoyer la candidature' },
+    personal: {
+      title: 'Vos informations',
+      help: 'Elles nous servent à vous contacter au sujet de votre candidature. Rien n’est publié.',
+      fullName: 'Nom complet',
+      email: 'Adresse e-mail',
+      phone: 'Numéro de téléphone',
+      nationality: 'Nationalité',
+      nationalityHint: 'Code pays à deux lettres, par exemple MA, NG ou IN.',
+    },
+    program: {
+      title: 'Parcours et programme',
+      backgroundLabel: 'Votre situation académique',
+      backgroundHelp: 'Elle détermine les documents que nous vous demandons.',
+      programLabel: 'Programme',
+      noPrograms: "Aucun programme n'est ouvert aux candidatures pour le moment. Revenez bientôt.",
+      years: '{years} ans',
+    },
+    documents: {
+      title: 'Vos documents',
+      help: 'PDF ou image, jusqu’à {max} Mo chacun. Des scans nets sont examinés plus vite.',
+      required: 'Requis',
+      optional: 'Facultatif',
+      choose: 'Choisir un fichier',
+      replace: 'Remplacer',
+      remove: 'Retirer',
+    },
+    review: {
+      title: 'Vérifier et envoyer',
+      documents: 'Documents',
+      missing: 'Encore nécessaire',
+      blocked: 'Joignez les documents suivants avant d’envoyer : {documents}.',
+    },
+    success: {
+      title: 'Candidature envoyée',
+      body: "Merci. Votre candidature a bien été reçue et se trouve maintenant entre les mains de l'équipe admissions de Your Choice Global.",
+      reference: 'Votre référence de candidature',
+      step1: 'Nous vérifions chacun de vos documents et vous contactons si l’un d’eux doit être remplacé.',
+      step2: 'Une fois votre dossier complet, un responsable des admissions l’examine et enregistre une décision.',
+      step3: "Si vous êtes admis, nous préparons votre lettre d'admission officielle et vous accompagnons jusqu'à l'arrivée.",
+      backHome: 'Retour au site',
+    },
+    errors: {
+      invalidInput: 'Certaines informations sont manquantes ou incorrectes. Vérifiez le formulaire.',
+      selectBackground: 'Choisissez votre situation académique.',
+      selectProgram: 'Choisissez un programme.',
+      emptyFile: 'Ce fichier est vide. Sélectionnez à nouveau le document.',
+      tooLarge: 'Ce fichier dépasse {max} Mo.',
+      unsupportedFile: 'Utilisez un PDF ou une image (JPEG, PNG ou WebP).',
+      documentsMissing: 'Certains documents requis sont manquants.',
+      programUnavailable: "Ce programme n'est plus ouvert aux candidatures.",
+      storageUnavailable:
+        'Vos documents n’ont pas pu être enregistrés. Réessayez sous peu ou contactez-nous.',
+      unknown: 'Votre candidature n’a pas pu être envoyée. Réessayez.',
+    },
+  },
+
+  ar: {
+    title: 'قدّم طلبك للدراسة في بخارى',
+    subtitle:
+      'طلب واحد. عرّفنا بنفسك، واختر برنامجك، وأرفق مستنداتك — تراجع Your Choice Global كل شيء وترافقك حتى القبول.',
+    steps: { personal: 'بياناتك', program: 'البرنامج', documents: 'المستندات', review: 'المراجعة' },
+    nav: { back: 'رجوع', next: 'متابعة', submit: 'إرسال الطلب' },
+    personal: {
+      title: 'بياناتك',
+      help: 'نستخدمها للتواصل معك بشأن طلبك. لا يُنشر أي منها.',
+      fullName: 'الاسم الكامل',
+      email: 'البريد الإلكتروني',
+      phone: 'رقم الهاتف',
+      nationality: 'الجنسية',
+      nationalityHint: 'رمز الدولة من حرفين، مثل MA أو NG أو IN.',
+    },
+    program: {
+      title: 'الدراسة والبرنامج',
+      backgroundLabel: 'وضعك الدراسي',
+      backgroundHelp: 'يحدّد المستندات التي نطلبها منك.',
+      programLabel: 'البرنامج',
+      noPrograms: 'لا يوجد برنامج مفتوح للتقديم حاليًا. يرجى العودة قريبًا.',
+      years: '{years} سنوات',
+    },
+    documents: {
+      title: 'مستنداتك',
+      help: 'ملف PDF أو صورة، حتى {max} ميغابايت لكل ملف. المسوحات الواضحة تُراجع أسرع.',
+      required: 'مطلوب',
+      optional: 'اختياري',
+      choose: 'اختيار ملف',
+      replace: 'استبدال',
+      remove: 'إزالة',
+    },
+    review: {
+      title: 'المراجعة والإرسال',
+      documents: 'المستندات',
+      missing: 'ما زال مطلوبًا',
+      blocked: 'أرفق ما يلي قبل الإرسال: {documents}.',
+    },
+    success: {
+      title: 'تم إرسال الطلب',
+      body: 'شكرًا لك. وصل طلبك وهو الآن لدى فريق القبول في Your Choice Global.',
+      reference: 'مرجع طلبك',
+      step1: 'نتحقق من كل مستند من مستنداتك ونتواصل معك إذا احتاج أي منها إلى استبدال.',
+      step2: 'بمجرد اكتمال ملفك، يراجعه مسؤول القبول ويسجّل القرار.',
+      step3: 'إذا تم قبولك، نُعدّ خطاب القبول الرسمي ونرافقك حتى الوصول.',
+      backHome: 'العودة إلى الموقع',
+    },
+    errors: {
+      invalidInput: 'بعض البيانات ناقصة أو غير صحيحة. يرجى مراجعة النموذج.',
+      selectBackground: 'اختر وضعك الدراسي.',
+      selectProgram: 'اختر برنامجًا.',
+      emptyFile: 'هذا الملف فارغ. اختر المستند مرة أخرى.',
+      tooLarge: 'حجم هذا الملف يتجاوز {max} ميغابايت.',
+      unsupportedFile: 'استخدم ملف PDF أو صورة (JPEG أو PNG أو WebP).',
+      documentsMissing: 'بعض المستندات المطلوبة ناقصة.',
+      programUnavailable: 'لم يعد هذا البرنامج مفتوحًا للتقديم.',
+      storageUnavailable: 'تعذّر حفظ مستنداتك. حاول بعد قليل أو تواصل معنا.',
+      unknown: 'تعذّر إرسال طلبك. يرجى المحاولة مرة أخرى.',
+    },
+  },
+
+  ru: {
+    title: 'Подать заявку на обучение в Бухаре',
+    subtitle:
+      'Одна заявка. Расскажите о себе, выберите программу и приложите документы — Your Choice Global всё проверит и проведёт вас до зачисления.',
+    steps: { personal: 'Ваши данные', program: 'Программа', documents: 'Документы', review: 'Проверка' },
+    nav: { back: 'Назад', next: 'Продолжить', submit: 'Отправить заявку' },
+    personal: {
+      title: 'Ваши данные',
+      help: 'Мы используем их, чтобы связаться с вами по заявке. Ничего не публикуется.',
+      fullName: 'Полное имя',
+      email: 'Электронная почта',
+      phone: 'Номер телефона',
+      nationality: 'Гражданство',
+      nationalityHint: 'Двухбуквенный код страны, например MA, NG или IN.',
+    },
+    program: {
+      title: 'Образование и программа',
+      backgroundLabel: 'Ваш образовательный статус',
+      backgroundHelp: 'От него зависит, какие документы мы у вас запросим.',
+      programLabel: 'Программа',
+      noPrograms: 'Сейчас нет программ, открытых для подачи заявок. Загляните чуть позже.',
+      years: '{years} лет',
+    },
+    documents: {
+      title: 'Ваши документы',
+      help: 'PDF или изображение, до {max} МБ каждый. Чёткие сканы проверяются быстрее.',
+      required: 'Обязательно',
+      optional: 'Необязательно',
+      choose: 'Выбрать файл',
+      replace: 'Заменить',
+      remove: 'Удалить',
+    },
+    review: {
+      title: 'Проверка и отправка',
+      documents: 'Документы',
+      missing: 'Ещё требуется',
+      blocked: 'Приложите следующее перед отправкой: {documents}.',
+    },
+    success: {
+      title: 'Заявка отправлена',
+      body: 'Спасибо. Ваша заявка получена и передана приёмной команде Your Choice Global.',
+      reference: 'Номер вашей заявки',
+      step1: 'Мы проверяем каждый документ и свяжемся с вами, если что-то потребуется заменить.',
+      step2: 'Когда дело будет полным, сотрудник приёмной комиссии рассмотрит его и зафиксирует решение.',
+      step3: 'При зачислении мы подготовим официальное письмо и проведём вас вплоть до прибытия.',
+      backHome: 'Вернуться на сайт',
+    },
+    errors: {
+      invalidInput: 'Некоторые данные отсутствуют или неверны. Проверьте форму.',
+      selectBackground: 'Выберите свой образовательный статус.',
+      selectProgram: 'Выберите программу.',
+      emptyFile: 'Этот файл пуст. Выберите документ ещё раз.',
+      tooLarge: 'Этот файл больше {max} МБ.',
+      unsupportedFile: 'Используйте PDF или изображение (JPEG, PNG или WebP).',
+      documentsMissing: 'Некоторых обязательных документов не хватает.',
+      programUnavailable: 'Эта программа больше не открыта для подачи заявок.',
+      storageUnavailable: 'Не удалось сохранить ваши документы. Попробуйте позже или свяжитесь с нами.',
+      unknown: 'Не удалось отправить заявку. Пожалуйста, попробуйте ещё раз.',
+    },
+  },
+};
+
+for (const [locale, apply] of Object.entries(B)) {
+  const path = `messages/${locale}.json`;
+  const messages = JSON.parse(readFileSync(path, 'utf8'));
+  messages.apply = apply;
+  writeFileSync(path, `${JSON.stringify(messages, null, 2)}\n`);
+  console.log(`updated ${path}`);
+}

@@ -1,0 +1,911 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* =============================================================================
+   SINCARTAGINA AGENCY — DESIGN TOKENS
+   ---------------------------------------------------------------------------
+   Single source of truth for the entire product: marketing site, admin CRM and
+   partner portal all inherit from this file. Re-theming the product is this
+   file and nothing else — no component anywhere names a colour.
+
+   Identity:  Carthaginian wine carries the brand and every dark surface,
+              warm cream is the ground, gold is the single action colour.
+
+   Anchors:   wine-800  #5F172E      wine-900 #4C0E23
+              cream     #F5EFE0      card     #FAF7F0
+              gold-500  #C7A664      gold-400 #E8C97A
+
+   MEASURED, NOT CHOSEN BY EYE. The four pairs the product depends on:
+
+     wine  on cream  → 11.1 : 1     body text and headings
+     cream on wine   → 11.1 : 1     every inverted panel
+     gold  on wine   →  5.5 : 1     the gold word inside a wine band
+     wine  on gold   →  5.5 : 1     dark label on the gold call to action
+
+   Gold on CREAM measures 2.0 : 1 and is therefore never text on the page
+   ground — `--gold-deep` exists for exactly that case and measures 5.3 : 1.
+   This is the single trap in the palette: the brand's most attractive colour
+   is unreadable on its own background.
+
+   Colours are authored in OKLCH so every scale steps evenly by perceived
+   lightness, which is what keeps large flat wine areas from banding.
+   ========================================================================== */
+
+@theme {
+  /* ---- Wine — the brand. Headlines, dark bands, the header, the rail. ----- */
+  --color-wine-50: oklch(0.968 0.01 8);
+  --color-wine-100: oklch(0.935 0.022 8);
+  --color-wine-200: oklch(0.878 0.045 7);
+  --color-wine-300: oklch(0.795 0.072 7);
+  --color-wine-400: oklch(0.665 0.105 6);
+  --color-wine-500: oklch(0.505 0.125 6);
+  --color-wine-600: oklch(0.415 0.122 6);
+  --color-wine-700: oklch(0.3715 0.1234 4.4); /* #711938 */
+  --color-wine-800: oklch(0.3325 0.1048 5.7); /* #5F172E */
+  --color-wine-900: oklch(0.2823 0.093 5.2); /* #4C0E23 */
+  --color-wine-950: oklch(0.225 0.075 5);
+
+  /* ---- Gold — the action colour, and the only one. ------------------------
+     Buttons, the accent word, rules and seals. Steps 700–900 exist so gold can
+     still be TEXT on cream, where the brand gold itself cannot. */
+  --color-gold-50: oklch(0.982 0.014 88);
+  --color-gold-100: oklch(0.962 0.028 88);
+  --color-gold-200: oklch(0.928 0.05 87);
+  --color-gold-300: oklch(0.882 0.07 86);
+  --color-gold-400: oklch(0.8454 0.1044 88.7); /* #E8C97A */
+  --color-gold-500: oklch(0.7403 0.0931 83.7); /* #C7A664 */
+  --color-gold-600: oklch(0.6421 0.0842 79.6); /* #A8874F */
+  --color-gold-700: oklch(0.56 0.078 78);
+  --color-gold-800: oklch(0.5 0.075 78);
+  --color-gold-900: oklch(0.42 0.065 77);
+  --color-gold-950: oklch(0.3 0.048 76);
+
+  /* ---- Sand — the paper. Page ground, sunken bands, hairlines. ------------ */
+  --color-sand-50: oklch(0.9765 0.0098 87.5); /* #FAF7F0 — cards */
+  --color-sand-100: oklch(0.9528 0.0209 88.7); /* #F5EFE0 — the page */
+  --color-sand-200: oklch(0.928 0.024 88);
+  --color-sand-300: oklch(0.888 0.018 85);
+  --color-sand-400: oklch(0.8 0.022 80);
+  --color-sand-500: oklch(0.68 0.022 60);
+  --color-sand-600: oklch(0.545 0.02 40);
+  --color-sand-700: oklch(0.5 0.02 40);
+  --color-sand-800: oklch(0.4 0.03 25);
+  --color-sand-900: oklch(0.33 0.035 18);
+  --color-sand-950: oklch(0.28 0.035 15);
+
+  /* ---- COMPATIBILITY ALIASES ---------------------------------------------
+     The product was built on a navy/azure palette. Both names are kept,
+     pointing at the ramps above, so that no call site had to be rewritten in a
+     find-and-replace nobody could review — Tailwind drops an unknown class
+     silently, which is the one kind of breakage a type-checker cannot catch.
+
+     `navy` now means wine; `azure` also means wine, because this brand has one
+     accent and it is gold, which already has its own scale. Prefer the real
+     names in new code.
+     ---------------------------------------------------------------------- */
+  --color-navy-50: var(--color-wine-50);
+  --color-navy-100: var(--color-wine-100);
+  --color-navy-200: var(--color-wine-200);
+  --color-navy-300: var(--color-wine-300);
+  --color-navy-400: var(--color-wine-400);
+  --color-navy-500: var(--color-wine-500);
+  --color-navy-600: var(--color-wine-600);
+  --color-navy-700: var(--color-wine-700);
+  --color-navy-800: var(--color-wine-800);
+  --color-navy-900: var(--color-wine-900);
+  --color-navy-950: var(--color-wine-950);
+
+  --color-azure-50: var(--color-wine-50);
+  --color-azure-100: var(--color-wine-100);
+  --color-azure-200: var(--color-wine-200);
+  --color-azure-300: var(--color-wine-300);
+  --color-azure-400: var(--color-wine-400);
+  --color-azure-500: var(--color-wine-500);
+  --color-azure-600: var(--color-wine-700);
+  --color-azure-700: var(--color-wine-800);
+  --color-azure-800: var(--color-wine-900);
+  --color-azure-900: var(--color-wine-900);
+  --color-azure-950: var(--color-wine-950);
+
+  /* =========================================================================
+     TYPOGRAPHY
+     Inter carries everything. At display sizes it is tracked in hard and set
+     tight — that is what separates Stripe/Linear-grade type from a default
+     Tailwind page. Instrument Serif appears italic, one or two words at a
+     time, as the single "luxury" note.
+     ====================================================================== */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+  --font-arabic: var(--font-noto-arabic), var(--font-inter), sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, monospace;
+
+  --text-2xs: 0.6875rem;
+  --text-2xs--line-height: 1rem;
+  --text-2xs--letter-spacing: 0.08em;
+
+  /* Display ramp — fluid, and every step re-tracks for its own size. */
+  --text-display-xs: clamp(1.75rem, 1.5rem + 1.1vw, 2.25rem);
+  --text-display-xs--line-height: 1.18;
+  --text-display-xs--letter-spacing: -0.02em;
+  --text-display-xs--font-weight: 500;
+
+  --text-display-sm: clamp(2.125rem, 1.7rem + 1.9vw, 3rem);
+  --text-display-sm--line-height: 1.12;
+  --text-display-sm--letter-spacing: -0.028em;
+  --text-display-sm--font-weight: 500;
+
+  --text-display-md: clamp(2.5rem, 1.85rem + 2.9vw, 4rem);
+  --text-display-md--line-height: 1.07;
+  --text-display-md--letter-spacing: -0.032em;
+  --text-display-md--font-weight: 500;
+
+  --text-display-lg: clamp(2.5rem, 1.7rem + 3.4vw, 4rem);
+  --text-display-lg--line-height: 1.04;
+  --text-display-lg--letter-spacing: -0.034em;
+  --text-display-lg--font-weight: 500;
+
+  /*
+   * Hero step. Sized against BOTH axes on purpose.
+   *
+   * A width-only clamp is what broke the hero on a 1366×768 laptop: 6.6vw
+   * resolved to ~112px, and a headline that tall pushed the subtitle and both
+   * CTAs below the fold. Viewport height is the real constraint for anything
+   * that has to share the first screen, so `min()` lets whichever axis is
+   * scarcer win.
+   */
+  --text-display-xl: clamp(2.5rem, min(5.2vw, 9vh), 5rem);
+  --text-display-xl--line-height: 0.98;
+  --text-display-xl--letter-spacing: -0.038em;
+  --text-display-xl--font-weight: 500;
+
+  /* =========================================================================
+     ELEVATION
+     On warm cream, shadows must be wine-tinted and shallow. The reference
+     barely casts one: a hairline border does the separating, and the shadow
+     only says "this sits on top". A grey shadow here would grey the cream.
+     ====================================================================== */
+  --shadow-hairline: 0 0 0 1px oklch(0.3325 0.1048 5.7 / 0.08);
+  --shadow-subtle: 0 1px 2px oklch(0.3325 0.1048 5.7 / 0.05);
+  --shadow-soft:
+    0 1px 2px oklch(0.3325 0.1048 5.7 / 0.05),
+    0 6px 18px -6px oklch(0.3325 0.1048 5.7 / 0.09);
+  --shadow-elevated:
+    0 1px 3px oklch(0.3325 0.1048 5.7 / 0.06),
+    0 14px 32px -10px oklch(0.3325 0.1048 5.7 / 0.13);
+  --shadow-premium:
+    0 2px 8px oklch(0.3325 0.1048 5.7 / 0.05),
+    0 26px 58px -18px oklch(0.3325 0.1048 5.7 / 0.18);
+  --shadow-float:
+    0 4px 12px oklch(0.3325 0.1048 5.7 / 0.06),
+    0 38px 88px -28px oklch(0.3325 0.1048 5.7 / 0.24);
+  --shadow-gold: 0 14px 40px -14px oklch(0.7403 0.0931 83.7 / 0.5);
+  --shadow-azure: 0 14px 40px -14px oklch(0.3325 0.1048 5.7 / 0.4);
+  --shadow-inner-light: inset 0 1px 0 0 oklch(1 0 0 / 0.1);
+
+  /* ---- Motion ------------------------------------------------------------- */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out-soft: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 640ms;
+  --duration-reveal: 900ms;
+
+  /* ---- Layout ------------------------------------------------------------- */
+  --spacing-section: clamp(5rem, 3rem + 8vw, 11rem);
+  --spacing-gutter: clamp(1.25rem, 0.5rem + 2.6vw, 2.75rem);
+  --container-content: 80rem;
+  --container-narrow: 64rem;
+  --container-prose: 44rem;
+}
+
+/* =============================================================================
+   SEMANTIC LAYER
+   Components never name a scale step. They ask for `bg-primary`,
+   `text-muted-foreground`, `border-hairline`. Re-theming = this block only.
+   ========================================================================== */
+
+:root {
+  /* The reference is soft but not round: cards and buttons share one corner. */
+  --radius: 0.875rem;
+
+  --background: oklch(0.9528 0.0209 88.7); /* #F5EFE0 */
+  --foreground: oklch(0.28 0.035 15);
+
+  /* Cards are the one near-white in the system. That is what separates them
+     from the cream they sit on — not a shadow, and not a heavier border. */
+  --card: oklch(0.9765 0.0098 87.5); /* #FAF7F0 */
+  --card-foreground: var(--foreground);
+
+  --popover: oklch(0.9765 0.0098 87.5);
+  --popover-foreground: var(--foreground);
+
+  /* Wine: identity, headings, every dark band. */
+  --primary: oklch(0.3325 0.1048 5.7);
+  --primary-foreground: oklch(0.9528 0.0209 88.7);
+  --primary-hover: oklch(0.2823 0.093 5.2);
+
+  /*
+   * Gold: the action colour.
+   *
+   * Its foreground is WINE, not white — the brand's own buttons carry a dark
+   * label, and white on this gold measures 1.9:1, which is illegible. Dark on
+   * gold measures 5.5:1.
+   */
+  --accent: oklch(0.7403 0.0931 83.7);
+  --accent-foreground: oklch(0.2823 0.093 5.2);
+  --accent-hover: oklch(0.7978 0.0992 86.5);
+  --accent-soft: oklch(0.7403 0.0931 83.7 / 0.18);
+
+  --gold: oklch(0.7403 0.0931 83.7);
+  --gold-foreground: oklch(0.2823 0.093 5.2);
+  /* Gold that is allowed to be TEXT on cream. 5.3:1 — see the note above. */
+  --gold-deep: oklch(0.5 0.075 78);
+  --gold-soft: oklch(0.7403 0.0931 83.7 / 0.18);
+
+  --secondary: oklch(0.928 0.024 88);
+  --secondary-foreground: oklch(0.3325 0.1048 5.7);
+
+  --muted: oklch(0.928 0.024 88);
+  --muted-foreground: oklch(0.5 0.02 40); /* 5.3:1 on cream */
+  --subtle-foreground: oklch(0.545 0.02 40); /* 4.6:1 on cream */
+
+  --destructive: oklch(0.52 0.17 28);
+  --destructive-foreground: oklch(1 0 0);
+  --success: oklch(0.52 0.1 152);
+  --success-foreground: oklch(1 0 0);
+  --warning: oklch(0.68 0.11 76);
+  --warning-foreground: oklch(0.28 0.035 15);
+  --info: var(--primary);
+  --info-foreground: var(--primary-foreground);
+
+  --border: oklch(0.888 0.018 85);
+  --hairline: oklch(0.3325 0.1048 5.7 / 0.1);
+  --input: oklch(0.86 0.02 84);
+  /*
+   * The focus ring is WINE, not gold. Gold on cream is the one pair in this
+   * palette that cannot be seen, and a focus ring nobody can see is the same
+   * as no focus ring for the people who navigate by keyboard.
+   */
+  --ring: oklch(0.3715 0.1234 4.4);
+
+  /* Surfaces */
+  --surface-raised: oklch(0.9765 0.0098 87.5);
+  --surface-sunken: oklch(0.928 0.024 88);
+  --surface-inverse: oklch(0.2823 0.093 5.2);
+  --surface-inverse-foreground: oklch(0.9528 0.0209 88.7);
+  --glass-bg: oklch(0.9528 0.0209 88.7 / 0.84);
+  --glass-border: oklch(0.888 0.018 85 / 0.9);
+  --glass-shadow: 0 18px 40px -18px oklch(0.3325 0.1048 5.7 / 0.24);
+
+  /* Dashboard chrome — reused by admin + partner. Wine, like the site header. */
+  --sidebar: oklch(0.2823 0.093 5.2);
+  --sidebar-foreground: oklch(0.878 0.045 7);
+  --sidebar-accent: oklch(0.3325 0.1048 5.7);
+  --sidebar-accent-foreground: oklch(0.9528 0.0209 88.7);
+  --sidebar-border: oklch(1 0 0 / 0.1);
+  --sidebar-ring: oklch(0.7403 0.0931 83.7);
+
+  /* Charts: gold leads, wine anchors, sand fills. */
+  --chart-1: oklch(0.7403 0.0931 83.7);
+  --chart-2: oklch(0.3715 0.1234 4.4);
+  --chart-3: oklch(0.2823 0.093 5.2);
+  --chart-4: oklch(0.8454 0.1044 88.7);
+  --chart-5: oklch(0.665 0.105 6);
+}
+
+/* Dark palette is authored in full even though the toggle ships disabled —
+   enabling it later is a config change, not a redesign. */
+.dark {
+  --background: oklch(0.2 0.045 8);
+  --foreground: oklch(0.955 0.014 86);
+
+  --card: oklch(0.245 0.055 6);
+  --card-foreground: var(--foreground);
+  --popover: oklch(0.245 0.055 6);
+  --popover-foreground: var(--foreground);
+
+  --primary: oklch(0.955 0.014 86);
+  --primary-foreground: oklch(0.2823 0.093 5.2);
+  --primary-hover: oklch(1 0 0);
+
+  --accent: oklch(0.7978 0.0992 86.5);
+  --accent-foreground: oklch(0.2 0.045 8);
+  --accent-hover: oklch(0.8454 0.1044 88.7);
+  --accent-soft: oklch(0.7978 0.0992 86.5 / 0.2);
+
+  --gold: oklch(0.7978 0.0992 86.5);
+  --gold-foreground: oklch(0.2 0.045 8);
+  --gold-deep: oklch(0.8454 0.1044 88.7);
+  --gold-soft: oklch(0.7978 0.0992 86.5 / 0.2);
+
+  --secondary: oklch(0.29 0.06 6);
+  --secondary-foreground: oklch(0.955 0.014 86);
+  --muted: oklch(0.29 0.06 6);
+  --muted-foreground: oklch(0.75 0.022 70);
+  --subtle-foreground: oklch(0.66 0.022 70);
+
+  --border: oklch(1 0 0 / 0.12);
+  --hairline: oklch(1 0 0 / 0.12);
+  --input: oklch(1 0 0 / 0.16);
+
+  --surface-raised: oklch(0.245 0.055 6);
+  --surface-sunken: oklch(0.175 0.04 8);
+  --surface-inverse: oklch(0.955 0.014 86);
+  --surface-inverse-foreground: oklch(0.2823 0.093 5.2);
+  --glass-bg: oklch(0.245 0.055 6 / 0.74);
+  --glass-border: oklch(1 0 0 / 0.1);
+
+  --sidebar: oklch(0.175 0.04 8);
+  --sidebar-foreground: oklch(0.878 0.045 7);
+  --sidebar-accent: oklch(0.245 0.055 6);
+  --sidebar-border: oklch(1 0 0 / 0.08);
+}
+
+/* Bridge the semantic layer into Tailwind's utility namespace. */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--primary-hover);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-gold-deep: var(--gold-deep);
+  --color-gold-soft: var(--gold-soft);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-subtle-foreground: var(--subtle-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+
+  --color-border: var(--border);
+  --color-hairline: var(--hairline);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-sunken: var(--surface-sunken);
+  --color-surface-inverse: var(--surface-inverse);
+  --color-surface-inverse-foreground: var(--surface-inverse-foreground);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --radius-xs: calc(var(--radius) - 0.625rem);
+  --radius-sm: calc(var(--radius) - 0.5rem);
+  --radius-md: calc(var(--radius) - 0.25rem);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 0.25rem);
+  --radius-2xl: calc(var(--radius) + 0.5rem);
+  --radius-3xl: calc(var(--radius) + 1rem);
+  --radius-4xl: calc(var(--radius) + 1.75rem);
+}
+
+/* =============================================================================
+   BASE
+   ========================================================================== */
+
+@layer base {
+  *,
+  ::after,
+  ::before {
+    @apply border-border;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: auto;
+  }
+
+  /* Lenis owns scrolling; native smooth behaviour would fight it. */
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11', 'ss03';
+    font-synthesis-weight: none;
+    overflow-x: clip;
+  }
+
+  /* Arabic swaps the stack and relaxes leading; display tracking must reset,
+     because negative tracking breaks Arabic letter joining. */
+  [lang='ar'] body {
+    font-family: var(--font-arabic);
+    line-height: 1.85;
+  }
+  [lang='ar'] :is(h1, h2, h3, h4, .font-serif) {
+    font-family: var(--font-arabic);
+    letter-spacing: 0;
+    font-style: normal;
+  }
+
+  /*
+   * EVERY HEADING IS SET IN THE SERIF.
+   *
+   * Declared once here rather than as a class on several hundred headings,
+   * which is what makes the face swappable: change `--font-serif` and the whole
+   * product follows, with nothing left in the old face because somebody missed
+   * a file. It is the face the client's own wordmark is set in.
+   *
+   * Only the FAMILY is set — weight stays whatever each component asked for.
+   * The Arabic override further down replaces it again, because this serif has
+   * no Arabic glyphs and a fallback mid-headline is the ugliest thing a
+   * bilingual site can do.
+   */
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply text-balance;
+    font-family: var(--font-serif);
+    font-style: normal;
+  }
+
+  p {
+    @apply text-pretty;
+  }
+
+  ::selection {
+    background-color: var(--accent);
+    color: var(--accent-foreground);
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+
+  /* Numerals in stats, tables and references must never shift width. */
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /*
+   * Reduced motion.
+   *
+   * The blunt version of this rule kills *all* transitions, which also removes
+   * hover and focus feedback — that feedback is information, not decoration,
+   * and a keyboard user needs it more than anyone. So instead: ambient
+   * animation stops outright, anything that travels is dropped from the
+   * transition list, and colour/opacity/shadow feedback survives at a duration
+   * short enough not to read as movement.
+   */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 120ms !important;
+      transition-property:
+        color, background-color, border-color, text-decoration-color, fill, stroke,
+        opacity, box-shadow, outline-color !important;
+    }
+  }
+}
+
+/* =============================================================================
+   COMPOSABLE UTILITIES
+   Deliberately few. Each one encodes a decision we want repeated exactly.
+   ========================================================================== */
+
+@utility container-content {
+  width: 100%;
+  margin-inline: auto;
+  max-width: var(--container-content);
+  padding-inline: var(--spacing-gutter);
+}
+
+@utility section-y {
+  padding-block: var(--spacing-section);
+}
+
+/* The one italic serif moment — used on a single word inside a headline. */
+@utility accent-serif {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* ---- Glass ---------------------------------------------------------------- */
+
+@utility glass {
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid var(--glass-border);
+}
+
+@utility glass-panel {
+  background-color: var(--glass-bg);
+  backdrop-filter: blur(28px) saturate(190%);
+  -webkit-backdrop-filter: blur(28px) saturate(190%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+}
+
+@utility glass-dark {
+  background-color: oklch(0.2823 0.093 5.2 / 0.62);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid oklch(1 0 0 / 0.12);
+}
+
+/* ---- Text treatments ------------------------------------------------------ */
+
+@utility text-gradient-navy {
+  background-image: linear-gradient(
+    165deg,
+    var(--color-wine-950) 0%,
+    var(--color-wine-800) 55%,
+    var(--color-wine-700) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility text-gradient-gold {
+  background-image: linear-gradient(
+    100deg,
+    var(--color-gold-600) 0%,
+    var(--color-gold-400) 45%,
+    var(--color-gold-600) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility text-gradient-light {
+  background-image: linear-gradient(
+    170deg,
+    oklch(1 0 0) 0%,
+    oklch(1 0 0 / 0.72) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ---- Surfaces and decoration ---------------------------------------------- */
+
+/* Soft mesh wash. Used behind the hero and inverse bands. */
+@utility bg-mesh-light {
+  background-image:
+    radial-gradient(48% 42% at 12% 8%, oklch(0.7403 0.0931 83.7 / 0.16) 0%, transparent 62%),
+    radial-gradient(42% 38% at 88% 12%, oklch(0.3325 0.1048 5.7 / 0.08) 0%, transparent 64%),
+    radial-gradient(58% 50% at 62% 96%, oklch(0.7403 0.0931 83.7 / 0.1) 0%, transparent 68%);
+}
+
+@utility bg-mesh-dark {
+  background-image:
+    radial-gradient(46% 44% at 16% 10%, oklch(0.3715 0.1234 4.4 / 0.55) 0%, transparent 62%),
+    radial-gradient(40% 38% at 84% 18%, oklch(0.7403 0.0931 83.7 / 0.14) 0%, transparent 64%),
+    radial-gradient(64% 54% at 50% 100%, oklch(0.505 0.125 6 / 0.34) 0%, transparent 70%);
+}
+
+@utility bg-grid-hairline {
+  background-image:
+    linear-gradient(to right, var(--hairline) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--hairline) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+
+@utility bg-grid-dark {
+  background-image:
+    linear-gradient(to right, oklch(1 0 0 / 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, oklch(1 0 0 / 0.055) 1px, transparent 1px);
+  background-size: 80px 80px;
+}
+
+/* Film grain. Kills banding on large gradients and adds a printed quality. */
+@utility bg-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.42'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+
+/* 1px top highlight — makes dark surfaces read as lit rather than flat. */
+@utility edge-light {
+  box-shadow: var(--shadow-inner-light);
+}
+
+/* Gold hairline rule used under eyebrows and section numbers. */
+@utility rule-gold {
+  background-image: linear-gradient(
+    to right,
+    var(--gold) 0%,
+    oklch(0.7403 0.0931 83.7 / 0) 100%
+  );
+}
+
+/* ---- Masks ---------------------------------------------------------------- */
+
+@utility mask-fade-b {
+  mask-image: linear-gradient(to bottom, black 58%, transparent 100%);
+}
+
+@utility mask-fade-t {
+  mask-image: linear-gradient(to top, black 58%, transparent 100%);
+}
+
+@utility mask-fade-x {
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 10%,
+    black 90%,
+    transparent 100%
+  );
+}
+
+@utility mask-radial-soft {
+  mask-image: radial-gradient(65% 65% at 50% 45%, black 40%, transparent 100%);
+}
+
+/* ---- Image framing --------------------------------------------------------
+   Every photographic container in the product uses this: a rounded frame with
+   an inner hairline so the image never floats unanchored on white.
+   ------------------------------------------------------------------------- */
+
+@utility frame {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-3xl);
+  isolation: isolate;
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow:
+      inset 0 0 0 1px oklch(1 0 0 / 0.1),
+      inset 0 0 0 2px oklch(0.3325 0.1048 5.7 / 0.08);
+    pointer-events: none;
+    z-index: 2;
+  }
+}
+
+/* Navy wash laid over imagery so any photograph inherits the brand. */
+@utility frame-tint {
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    pointer-events: none;
+    background:
+      linear-gradient(to top, oklch(0.2823 0.093 5.2 / 0.62) 0%, transparent 55%),
+      linear-gradient(to bottom right, oklch(0.3325 0.1048 5.7 / 0.2) 0%, transparent 60%);
+  }
+}
+
+/* ---- Interaction ---------------------------------------------------------- */
+
+/* Cursor-follow highlight. Pairs with the Spotlight component, which sets
+   --spot-x / --spot-y on pointer move. */
+@utility spotlight {
+  position: relative;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    opacity: 0;
+    transition: opacity var(--duration-base) var(--ease-out-quint);
+    background: radial-gradient(
+      420px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+      oklch(0.7403 0.0931 83.7 / 0.14),
+      transparent 70%
+    );
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  &:hover::before {
+    opacity: 1;
+  }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* =============================================================================
+   KEYFRAMES — ambient only.
+   Entrance choreography lives in Framer Motion, not here.
+   ========================================================================== */
+
+@keyframes float-y {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0);
+  }
+}
+
+@keyframes drift {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(3%, -4%, 0) scale(1.06);
+  }
+  66% {
+    transform: translate3d(-3%, 3%, 0) scale(0.97);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes shine-sweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(calc(-50% - var(--marquee-gap, 3rem) / 2));
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+@keyframes accordion-down {
+  from {
+    height: 0;
+    opacity: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+    opacity: 1;
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+    opacity: 1;
+  }
+  to {
+    height: 0;
+    opacity: 0;
+  }
+}
+
+@utility animate-float-y {
+  animation: float-y 7s var(--ease-in-out-soft) infinite;
+}
+
+@utility animate-drift {
+  animation: drift 26s var(--ease-in-out-soft) infinite;
+}
+
+@utility animate-marquee {
+  animation: marquee 46s linear infinite;
+}
+
+@utility animate-pulse-ring {
+  animation: pulse-ring 2.6s var(--ease-out-quint) infinite;
+}
+
+@utility animate-accordion-down {
+  animation: accordion-down 0.36s var(--ease-out-quint);
+}
+
+@utility animate-accordion-up {
+  animation: accordion-up 0.3s var(--ease-out-quint);
+}
+
+
+/* ===========================================================================
+   PRINT ISOLATION
+   ===========================================================================
+   The letter print view lives inside the admin route, so it inherits the
+   dashboard sidebar and header. Rather than duplicating the route outside that
+   layout — which would mean a second copy of the guard and the data fetch —
+   the sheet is isolated at print time.
+
+   `visibility` rather than `display`: hiding an ancestor with `display: none`
+   would take the sheet down with it, whereas `visibility` is re-assertable on
+   a descendant. The sheet is then lifted out of the flow so it starts at the
+   top of the page instead of wherever the chrome left it.
+
+   Logical `inset-inline-start` keeps this correct in Arabic.
+   =========================================================================== */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .print-sheet,
+  .print-sheet * {
+    visibility: visible;
+  }
+
+  .print-sheet {
+    position: absolute;
+    top: 0;
+    inset-inline-start: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+}

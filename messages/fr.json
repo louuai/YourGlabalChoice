@@ -1,0 +1,1974 @@
+{
+  "common": {
+    "brand": "SinCartagina Agency",
+    "learnMore": "En savoir plus",
+    "getStarted": "Commencer",
+    "applyNow": "Commencer mon parcours",
+    "bookCall": "Prendre rendez-vous",
+    "talkToAdvisor": "Parler à un conseiller",
+    "readMore": "Lire la suite",
+    "viewAll": "Tout voir",
+    "back": "Retour",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "submit": "Envoyer",
+    "cancel": "Annuler",
+    "save": "Enregistrer",
+    "search": "Rechercher",
+    "loading": "Chargement…",
+    "comingSoon": "Bientôt disponible",
+    "phase1Notice": "Fondation de l'interface — les données et les workflows arrivent à la prochaine phase.",
+    "language": "Langue",
+    "skipToContent": "Aller au contenu",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "programs": "Programmes",
+    "admissions": "Services",
+    "partners": "Partenaires",
+    "recognition": "Pourquoi la Chine",
+    "contact": "Contact",
+    "verify": "Vérifier une lettre",
+    "partnerLogin": "Espace partenaire",
+    "becomePartner": "Devenir partenaire",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "login": "Se connecter",
+    "dashboard": "Tableau de bord"
+  },
+  "footer": {
+    "explore": "Explorer",
+    "forPartners": "Partenaires",
+    "legal": "Mentions légales",
+    "tagline": "Votre porte d’entrée vers les études en Chine.",
+    "newsletterTitle": "Actualités des admissions",
+    "newsletterBody": "Dates de rentrée, listes de documents et échéances — quelques emails par an, rien de plus.",
+    "emailPlaceholder": "votre@email.com",
+    "subscribe": "S'abonner",
+    "rights": "Tous droits réservés.",
+    "builtWith": "Hammamet · Tunisie",
+    "statementLead": "Étudier en Chine,",
+    "statementEmphasis": "correctement."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "De Carthage à la route de la soie",
+      "titleLine1": "Votre porte d’entrée",
+      "titleEmphasis": "vers les études",
+      "titleLine2": "en Chine",
+      "subtitle": "Une agence éducative spécialisée dans l’orientation vers les études en Chine — de la Tunisie jusqu’aux meilleures universités chinoises. Nous vous accompagnons de la première étape à la dernière.",
+      "primaryCta": "Commencer mon parcours",
+      "secondaryCta": "Découvrir nos services",
+      "trustNote": "À vos côtés de la première consultation jusqu’à votre arrivée sur le campus",
+      "scroll": "Défiler",
+      "videoLabel": "Étudier en Chine avec SinCartagina Agency",
+      "service1": "Orientation",
+      "service2": "Dossier d’admission",
+      "service3": "Visa étudiant",
+      "service4": "Bourses"
+    },
+    "stats": {
+      "students": "Étudiants accompagnés",
+      "acceptance": "Taux d’acceptation",
+      "cities": "Villes chinoises",
+      "universities": "Universités accessibles"
+    },
+    "trust": {
+      "title": "Ce que nous faisons",
+      "item1": "Orientation académique vers les universités chinoises",
+      "item2": "Dossiers d’admission, traduits et légalisés",
+      "item3": "Visa étudiant suivi jusqu’à l’accord",
+      "item4": "Préparation au départ et bourses d’études"
+    },
+    "representative": {
+      "eyebrow": "Qui sommes-nous",
+      "titleLead": "Un pont entre",
+      "titleEmphasis": "Carthage",
+      "titleTail": "et la Chine.",
+      "body": "SinCartagina est une agence éducative spécialisée dans l’orientation vers les études en Chine, de la Tunisie vers les meilleures universités du pays. Nous pensons que chaque étudiant mérite un parcours clair et fiable : nos services couvrent donc toutes les étapes du voyage, de la première consultation jusqu’au jour où vous entrez sur votre campus.",
+      "imageAlt": "Un tableau d’images des études en Chine — campus, livres, apprentissage du chinois et examen HSK.",
+      "sealTitle": "De Carthage à la route de la soie",
+      "cta": "Découvrir nos services",
+      "point1Title": "Une expertise fiable",
+      "point1Body": "Un accompagnement professionnel fondé sur une connaissance approfondie du système éducatif chinois.",
+      "point2Title": "Un accompagnement complet",
+      "point2Body": "Nous restons à vos côtés à chaque étape, du dossier jusqu’à l’inscription universitaire.",
+      "point3Title": "Six villes au choix",
+      "point3Body": "Six grandes villes chinoises, couvrant des spécialités et des niveaux variés."
+    },
+    "why": {
+      "eyebrow": "Ce que nous offrons",
+      "titleLead": "Nos services,",
+      "titleEmphasis": "de bout en bout.",
+      "subtitle": "Tout ce dont vous avez besoin pour étudier en Chine, au même endroit.",
+      "item1Title": "Consultation et orientation",
+      "item1Body": "Une séance complète pour analyser votre dossier académique et choisir la spécialité et l’université qui vous conviennent.",
+      "item2Title": "Dossier d’admission",
+      "item2Body": "Préparation, traduction et légalisation de tous les documents d’inscription, déposés auprès des universités dans les formes.",
+      "item3Title": "Suivi du visa",
+      "item3Body": "Une aide complète pour constituer le dossier de visa étudiant, et son suivi jusqu’à l’accord.",
+      "item4Title": "Préparation au départ",
+      "item4Body": "Tout ce qu’il faut savoir sur la vie en Chine : logement, transports et intégration.",
+      "item5Title": "Bourses d’études",
+      "item5Body": "Orientation vers les bourses gouvernementales et universitaires disponibles, et dépôt des candidatures."
+    },
+    "process": {
+      "eyebrow": "Le parcours",
+      "titleLead": "Comment ça",
+      "titleEmphasis": "marche ?",
+      "subtitle": "Six étapes claires, du premier message au premier jour de cours.",
+      "imageAlt": "Étudiants internationaux dans une université chinoise",
+      "step1Title": "Prise de contact",
+      "step1Body": "Écrivez-nous sur Instagram ou via le formulaire pour réserver une séance de conseil gratuite.",
+      "step2Title": "Analyse de votre dossier",
+      "step2Body": "Nous étudions votre niveau et la spécialité visée pour identifier les universités qui vous correspondent.",
+      "step3Title": "Choix de l’université",
+      "step3Body": "Nous vous proposons une liste d’universités avec le détail de chaque programme et les frais d’admission.",
+      "step4Title": "Constitution du dossier",
+      "step4Body": "Nous vous aidons à réunir tous les documents requis, à les faire traduire et légaliser officiellement.",
+      "step5Title": "Admission et visa",
+      "step5Body": "Nous suivons votre dossier d’admission, puis vous aidons à obtenir le visa étudiant sans accroc.",
+      "step6Title": "Départ pour la Chine",
+      "step6Body": "Nous vous transmettons tout ce qu’il faut savoir avant le départ et sur la vie universitaire, pour partir en confiance."
+    },
+    "metrics": {
+      "eyebrow": "En chiffres",
+      "titleLead": "Un bilan que vous pouvez",
+      "titleEmphasis": "vérifier.",
+      "subtitle": "Chaque chiffre présenté ici correspond à des lettres d'admission portant une référence vérifiable sur ce site.",
+      "years": "Années de représentation de l'institut",
+      "letters": "Lettres d'admission émises"
+    },
+    "programs": {
+      "eyebrow": "Programmes",
+      "titleLead": "Des diplômes enseignés",
+      "titleEmphasis": "en anglais.",
+      "subtitle": "Un cursus médical complet dans un institut d'État, conçu pour les étudiants internationaux.",
+      "duration": "Durée",
+      "language": "Langue",
+      "intake": "Prochaine rentrée",
+      "tuition": "Frais de scolarité",
+      "perYear": "/ an"
+    },
+    "campus": {
+      "eyebrow": "La vie sur le campus",
+      "titleLead": "Une expérience étudiante",
+      "titleEmphasis": "à Boukhara.",
+      "subtitle": "Boukhara est une ville d'Ouzbékistan classée au patrimoine mondial de l'UNESCO. Demandez-nous à quoi ressemble le quotidien des étudiants internationaux sur place — logement, budget, déplacements.",
+      "caption": {
+        "campus": "Boukhara, Ouzbékistan",
+        "laboratory": "Installations d'enseignement",
+        "students": "Vie étudiante"
+      },
+      "alt": {
+        "cohort": "Étudiants et enseignants de l'institut en blouse blanche, avec des modèles anatomiques pédagogiques.",
+        "institute": "Le bâtiment de l'Institut d'État de médecine de Boukhara, des étudiants rassemblés sur le parvis.",
+        "clinical": "Étudiants et chirurgiens en tenue de bloc pendant une formation clinique et chirurgicale au bloc opératoire."
+      }
+    },
+    "partners": {
+      "eyebrow": "Agences partenaires",
+      "titleLead": "Vos étudiants restent",
+      "titleEmphasis": "vos étudiants.",
+      "subtitle": "Les agences de voyage et d'éducation disposent d'un portail dédié : dépôt des dossiers, suivi des validations, téléchargement des contrats contresignés. Chaque agence est configurée pour ne voir que ses propres étudiants, et nous vérifions chaque demande avant d'ouvrir un compte.",
+      "primaryCta": "Devenir partenaire",
+      "b1Title": "Isolation des données garantie",
+      "b1Body": "Le portail est conçu pour que chaque agence ne voie que ses propres étudiants. L'accès est accordé par agence, et nous vérifions chaque demande avant d'ouvrir un compte.",
+      "b2Title": "Documents et contrats",
+      "b2Body": "Déposez les dossiers, téléchargez les contrats contresignés et suivez chaque validation au même endroit plutôt que dans un fil d'emails.",
+      "b3Title": "La même chronologie en direct",
+      "b3Body": "Vous voyez exactement ce que voit notre équipe des admissions, mis à jour en continu — de quoi répondre à votre client sans nous appeler."
+    },
+    "faq": {
+      "eyebrow": "Questions fréquentes",
+      "titleLead": "Ce que les étudiants",
+      "titleEmphasis": "nous demandent.",
+      "helpBody": "Votre question n’est pas là ? Écrivez-nous directement sur Instagram, un conseiller vous répondra.",
+      "helpCta": "Nous contacter",
+      "q1": "Pourquoi étudier en Chine ?",
+      "a1": "La Chine réunit des universités classées au niveau international, des frais de scolarité et un coût de la vie à la portée d’un étudiant, et un large éventail de bourses gouvernementales et universitaires. Un diplôme chinois ouvre les marchés du travail asiatiques et internationaux, et il est reconnu dans un grand nombre de pays.",
+      "q2": "Dans quelle langue les cours sont-ils dispensés ?",
+      "a2": "Certains programmes sont entièrement en anglais, d’autres en chinois. Nous vous aidons à choisir la voie adaptée à votre niveau ; si vous optez pour le chinois, une année préparatoire de langue précède la spécialité.",
+      "q3": "La vie en Chine est-elle chère ?",
+      "a3": "Cela varie beaucoup d’une ville à l’autre : Shanghai et Pékin coûtent plus cher que Wuhan, Xi’an ou Chengdu. Le logement universitaire et les cantines du campus réduisent nettement le budget, et nous vous donnons une estimation réaliste par ville avant que vous décidiez.",
+      "q4": "Que fait exactement SinCartagina ?",
+      "a4": "Nous assurons l’orientation et le conseil académique, la préparation du dossier d’admission universitaire, la traduction et la légalisation des documents, le suivi du dossier de visa étudiant et les conseils sur la vie en Chine avant le départ — ainsi que l’orientation vers les bourses disponibles et le dépôt de ces candidatures. Notre objectif est d’être votre compagnon à chaque étape, jusqu’à l’université, en toute sérénité.",
+      "q5": "À quoi ressemble la vie étudiante en Chine ?",
+      "a5": "Les universités chinoises proposent un logement étudiant, des installations sportives, des associations et des bureaux dédiés aux étudiants internationaux. Vous trouverez une communauté étudiante arabe dans la plupart des grandes villes, et nous vous indiquons ce qu’il faut pour vous intégrer dès la première semaine.",
+      "q6": "Quelles différences entre les grandes villes chinoises pour étudier ?",
+      "a6": "Pékin et Shanghai concentrent les universités les plus anciennes et les meilleures opportunités de stage, avec un coût de la vie plus élevé. Wuhan, Xi’an et Chengdu offrent de solides universités à moindre coût et une vie étudiante plus calme. Guangzhou est la plus proche du monde des affaires. Nous vous aidons à choisir selon votre spécialité et votre budget."
+    },
+    "cta": {
+      "titleLead": "Commencez votre parcours",
+      "titleEmphasis": "aujourd’hui.",
+      "subtitle": "Contactez-nous et faites le premier pas vers les études en Chine. La première consultation est gratuite.",
+      "primary": "Commencer mon parcours",
+      "secondary": "Nous écrire sur Instagram"
+    },
+    "commitments": {
+      "eyebrow": "Notre méthode",
+      "titleLead": "Ce à quoi nous nous",
+      "titleEmphasis": "engageons.",
+      "subtitle": "Pas des résultats que nous ne pouvons pas promettre — la façon dont nous nous engageons à traiter votre dossier.",
+      "c1Title": "Un conseiller identifié",
+      "c1Body": "Une personne suit votre dossier du premier email à votre arrivée, et vous savez toujours de qui il s'agit.",
+      "c2Title": "Vérifié avant transmission",
+      "c2Body": "Nous contrôlons chaque document selon les exigences de l'institut avant qu'il n'arrive à la commission d'admission, pour qu'un dossier ne soit pas rejeté pour un problème de forme.",
+      "c3Title": "Des documents vérifiables",
+      "c3Body": "Chaque lettre d'admission que nous émettons porte une référence consultable sur notre page publique de vérification.",
+      "c4Title": "Votre langue",
+      "c4Body": "Nos conseillers travaillent en anglais, français et arabe. Une décision de cette ampleur ne se prend pas via une application de traduction."
+    },
+    "destinations": {
+      "eyebrow": "Nos destinations",
+      "titleLead": "Les villes",
+      "titleEmphasis": "chinoises.",
+      "subtitle": "Les principales destinations d’études en Chine.",
+      "items": {
+        "wuhan": {
+          "name": "Wuhan",
+          "latin": "Wuhan",
+          "landmark": "Le célèbre lac de l’Est"
+        },
+        "shanghai": {
+          "name": "Shanghai",
+          "latin": "Shanghai",
+          "landmark": "La tour de la Perle de l’Orient"
+        },
+        "beijing": {
+          "name": "Pékin",
+          "latin": "Beijing",
+          "landmark": "La Grande Muraille"
+        },
+        "guangzhou": {
+          "name": "Guangzhou",
+          "latin": "Guangzhou",
+          "landmark": "La tour de Canton"
+        },
+        "xian": {
+          "name": "Xi’an",
+          "latin": "Xi'an",
+          "landmark": "L’armée de terre cuite"
+        },
+        "chengdu": {
+          "name": "Chengdu",
+          "latin": "Chengdu",
+          "landmark": "La base des pandas géants"
+        }
+      }
+    }
+  },
+  "about": {
+    "title": "À propos de SinCartagina Agency",
+    "subtitle": "Un pont entre Carthage et la Chine.",
+    "body": "SinCartagina est une agence éducative spécialisée dans l’orientation vers les études en Chine, de la Tunisie vers les meilleures universités du pays. Nous pensons que chaque étudiant mérite un parcours clair et fiable.",
+    "mission": {
+      "eyebrow": "Notre mission",
+      "title": "Un parcours clair, pas un saut dans l’inconnu",
+      "body": "Choisir d’étudier dans un pays nouveau est l’une des décisions les plus difficiles qu’un étudiant prenne. Notre travail est d’en faire un parcours clair : nos services couvrent chaque étape du voyage, de la première consultation jusqu’à votre arrivée sur le campus, pour que vous puissiez vous consacrer à vos études."
+    },
+    "phases": {
+      "eyebrow": "Notre méthode",
+      "title": "Trois étapes, du premier document au premier cours",
+      "items": {
+        "admission": {
+          "title": "Admission et documents",
+          "body": "Une séance complète pour analyser votre dossier académique et choisir la spécialité et l’université qui vous conviennent, puis la préparation, la traduction et la légalisation de tous les documents d’inscription et leur dépôt auprès des universités."
+        },
+        "visa": {
+          "title": "Le visa étudiant",
+          "body": "Une aide complète pour constituer le dossier de visa étudiant et le suivre jusqu’à l’accord, pendant que votre dossier d’admission est suivi en parallèle."
+        },
+        "arrival": {
+          "title": "Avant le départ, et l’intégration",
+          "body": "Tout ce qu’il faut savoir sur la vie en Chine — logement, transports, intégration — ainsi que l’orientation vers les bourses gouvernementales et universitaires disponibles."
+        }
+      }
+    },
+    "commitments": {
+      "eyebrow": "Pourquoi nous",
+      "title": "Quatre engagements",
+      "description": "Ce que vous trouvez ici, et rarement ailleurs.",
+      "items": {
+        "protection": {
+          "title": "Une expertise fiable",
+          "body": "Un accompagnement professionnel fondé sur une connaissance approfondie du système éducatif chinois."
+        },
+        "accountability": {
+          "title": "Un accompagnement complet",
+          "body": "Nous restons à vos côtés à chaque étape, du dossier jusqu’à l’inscription universitaire."
+        },
+        "emergency": {
+          "title": "Six villes au choix",
+          "body": "Six grandes villes chinoises, couvrant des spécialités et des niveaux variés."
+        },
+        "duration": {
+          "title": "La meilleure candidature possible",
+          "body": "Nous choisissons avec vous l’université adaptée à votre dossier, pour lui donner ses meilleures chances."
+        }
+      },
+      "source": "Source : les services et engagements tels que SinCartagina Agency les publie sur son propre site."
+    }
+  },
+  "programs": {
+    "title": "Programmes",
+    "subtitle": "Les programmes de nos universités partenaires en Chine, ouverts aux étudiants internationaux. Demandez-nous le descriptif à jour de n’importe quel programme.",
+    "years": "{count, plural, one {# an} other {# ans}}",
+    "language": {
+      "english": "Anglais"
+    },
+    "detailsCta": "Demander le descriptif complet",
+    "detailsPending": "Les descriptifs de programme sont confirmés directement avec l'institut. Demandez-les-nous et nous vous enverrons la version en vigueur.",
+    "levels": {
+      "bachelor": "Licence (Bachelor)",
+      "clinical_residency": "Résidanat clinique",
+      "master": "Master"
+    },
+    "levelLabel": "Niveau académique",
+    "specialityLabel": "Spécialité"
+  },
+  "admissions": {
+    "title": "Admissions",
+    "subtitle": "Ce que nous attendons de vous, quand, et ce qui se passe à chaque étape."
+  },
+  "partners": {
+    "title": "Devenir partenaire",
+    "subtitle": "Agences de voyage et d'éducation : gérez vos étudiants dans votre propre tableau de bord.",
+    "benefit1Title": "Vos étudiants restent les vôtres",
+    "benefit1Body": "Le portail est conçu pour que chaque agence ne voie que ses propres étudiants. L'accès est accordé par agence, et nous vérifions chaque demande avant d'ouvrir un compte.",
+    "benefit2Title": "Documents et contrats",
+    "benefit2Body": "Déposez les dossiers, téléchargez les contrats signés, suivez les validations au même endroit.",
+    "benefit3Title": "Statut en temps réel",
+    "benefit3Body": "La même chronologie que celle de notre équipe des admissions.",
+    "applyTitle": "Demander un compte partenaire",
+    "applyBody": "Envoyez-nous les informations de votre agence. Chaque demande est vérifiée avant l'ouverture de l'accès.",
+    "register": {
+      "agencyHeading": "Votre agence",
+      "accountHeading": "Votre compte",
+      "submit": "Enregistrer l'agence",
+      "reviewHint": "L'inscription ne donne pas accès. Notre équipe examine chaque agence et l'active une fois le partenariat convenu.",
+      "alreadyRegistered": "Déjà inscrit ?",
+      "fields": {
+        "name": "Nom de l'agence",
+        "legalName": "Raison sociale",
+        "legalNameHint": "Telle qu'elle figure sur votre immatriculation.",
+        "country": "Pays",
+        "countryHint": "Code à deux lettres, par ex. MA, NG, IN.",
+        "phone": "Téléphone (facultatif)",
+        "fullName": "Votre nom complet",
+        "email": "E-mail professionnel",
+        "emailHint": "Vous vous connecterez avec cette adresse, et nous l'utiliserons pour joindre l'agence.",
+        "password": "Mot de passe",
+        "confirmPassword": "Confirmer le mot de passe"
+      },
+      "done": {
+        "reviewNotice": "Votre agence est enregistrée en attente. Vous pouvez vous connecter, mais les étudiants et les candidatures ne s'ouvriront qu'une fois le partenariat activé par notre équipe.",
+        "signIn": "Aller à la connexion",
+        "ready": {
+          "title": "Agence enregistrée",
+          "body": "Votre compte est prêt et vous êtes déjà connecté. Votre agence attend maintenant la validation de notre équipe — aucun e-mail de confirmation n'est nécessaire."
+        },
+        "confirmEmail": {
+          "title": "Confirmez votre e-mail",
+          "body": "Nous avons envoyé un lien de confirmation à {email}. Ouvrez-le, puis connectez-vous : l'enregistrement de votre agence se termine automatiquement à cette première connexion."
+        },
+        "openSpace": "Ouvrir mon espace"
+      },
+      "errors": {
+        "invalidInput": "Vérifiez les champs signalés et réessayez.",
+        "failed": "Nous n'avons pas pu finaliser l'inscription. Si vous avez déjà un compte avec cette adresse, connectez-vous plutôt.",
+        "rateLimited": "Trop de tentatives d'inscription depuis ce serveur dans la dernière heure. Patientez quelques minutes et réessayez — aucun second compte n'a été créé."
+      }
+    }
+  },
+  "recognition": {
+    "eyebrow": "Pourquoi la Chine",
+    "title": "Pourquoi étudier en Chine ?",
+    "subtitle": "Une destination qui réunit des universités classées au niveau international, des coûts abordables et de nombreuses bourses.",
+    "accreditation": "Première consultation gratuite",
+    "question": "Qu’est-ce qui fait de la Chine une destination d’études ?",
+    "answer": "La Chine réunit des universités classées au niveau international, des frais de scolarité et un coût de la vie à la portée d’un étudiant, et un large éventail de bourses gouvernementales et universitaires. Un diplôme chinois ouvre les marchés du travail asiatiques et internationaux, et il est reconnu dans un grand nombre de pays.",
+    "cta": {
+      "title": "Commencez votre parcours en confiance",
+      "body": "Contactez-nous et faites le premier pas vers les études en Chine. La première consultation est gratuite.",
+      "action": "Commencer mon parcours",
+      "secondary": "Découvrir nos services"
+    },
+    "routes": {
+      "eyebrow": "Cinq raisons",
+      "title": "Ce que la Chine offre à un étudiant",
+      "columns": {
+        "country": "Domaine",
+        "system": "Référence",
+        "mechanism": "Détail"
+      },
+      "items": {
+        "ranking": {
+          "country": "Universités classées",
+          "mechanism": "De nombreuses universités chinoises figurent dans les classements internationaux — ingénierie, médecine, commerce, informatique et davantage."
+        },
+        "cost": {
+          "country": "Un coût abordable",
+          "mechanism": "Des frais de scolarité et un coût de la vie inférieurs à la plupart des destinations européennes, variables selon les villes. Nous vous donnons une estimation réaliste par ville avant que vous décidiez."
+        },
+        "scholarships": {
+          "country": "Bourses gouvernementales et universitaires",
+          "mechanism": "Bourses du China Scholarship Council (CSC), ainsi que des dispositifs universitaires et provinciaux. Nous vous orientons vers ce qui est disponible et déposons les candidatures."
+        },
+        "language": {
+          "country": "Langue d’enseignement",
+          "mechanism": "Des programmes entièrement en anglais et d’autres en chinois, avec une année préparatoire de langue avant la spécialité si vous choisissez la voie chinoise."
+        },
+        "career": {
+          "country": "Après le diplôme",
+          "mechanism": "Un diplôme qui ouvre les marchés du travail asiatiques et internationaux, avec l’expérience du premier partenaire commercial de l’Afrique du Nord."
+        }
+      }
+    },
+    "steps": {
+      "eyebrow": "Les étapes",
+      "title": "Trois étapes entre nous et votre place",
+      "items": {
+        "consultation": {
+          "title": "Consultation et orientation",
+          "body": "Une séance complète pour analyser votre dossier académique et choisir la spécialité et l’université qui vous conviennent."
+        },
+        "file": {
+          "title": "Le dossier d’admission",
+          "body": "Préparation, traduction et légalisation de tous les documents d’inscription, déposés auprès des universités dans les formes."
+        },
+        "visa": {
+          "title": "Suivi du visa",
+          "body": "Une aide complète pour constituer le dossier de visa étudiant, et son suivi jusqu’à l’accord."
+        }
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Dites-nous où vous avez étudié et ce que vous souhaitez étudier. Un conseiller vous répondra.",
+    "name": "Nom complet",
+    "email": "Email",
+    "phone": "Téléphone",
+    "country": "Pays",
+    "message": "Message",
+    "send": "Envoyer"
+  },
+  "verify": {
+    "title": "Vérifier une lettre d'admission",
+    "subtitle": "Saisissez la référence imprimée sur la lettre ou scannez son QR code.",
+    "placeholder": "ex. YCG-2026-004821",
+    "action": "Vérifier",
+    "helper": "La vérification est gratuite et ne nécessite aucun compte.",
+    "states": {
+      "validTitle": "Document officiel",
+      "validBody": "Ce document est enregistré par SinCartagina Agency et est actuellement valide.",
+      "revokedTitle": "Document révoqué",
+      "revokedBody": "Ce document n'est plus valide. Contactez l'organisme émetteur si vous pensez qu'il s'agit d'une erreur.",
+      "notFoundTitle": "Document introuvable",
+      "notFoundBody": "Cette référence de vérification n'a pas pu être vérifiée. Vérifiez la référence imprimée sur le document et réessayez.",
+      "unavailableTitle": "Vérification indisponible",
+      "unavailableBody": "Le service de vérification est momentanément injoignable. Merci de réessayer sous peu.",
+      "tryAnother": "Vérifier une autre référence",
+      "footerNote": "La vérification confirme que {organisation} détient un enregistrement correspondant à cette référence. Elle ne constitue pas une déclaration relative à l'immigration ou à l'éligibilité académique."
+    },
+    "fields": {
+      "reference": "Référence",
+      "student": "Étudiant",
+      "university": "Établissement",
+      "program": "Programme",
+      "academicYear": "Année académique",
+      "issued": "Émise le",
+      "issuer": "Émis par"
+    }
+  },
+  "auth": {
+    "signInTitle": "Connexion",
+    "signInSubtitle": "Accédez à votre tableau de bord partenaire ou administrateur.",
+    "signUpTitle": "Créer un compte",
+    "signUpSubtitle": "Réservé aux agences partenaires. Les étudiants passent par le formulaire de candidature.",
+    "email": "Adresse email",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "forgotPassword": "Mot de passe oublié ?",
+    "signIn": "Se connecter",
+    "signUp": "Créer le compte",
+    "noAccount": "Pas encore de compte ?",
+    "haveAccount": "Vous avez déjà un compte ?",
+    "backToSite": "Retour au site",
+    "aside": "Un seul tableau de bord pour chaque dossier, document et contrat.",
+    "fullName": "Nom complet",
+    "newPassword": "Nouveau mot de passe",
+    "passwordHint": "Au moins 8 caractères, avec majuscule, minuscule et chiffre.",
+    "sendResetLink": "Envoyer le lien",
+    "updatePassword": "Mettre à jour le mot de passe",
+    "forgotSubtitle": "Saisissez l'adresse email de votre compte et nous vous enverrons un lien de réinitialisation.",
+    "resetTitle": "Choisir un nouveau mot de passe",
+    "resetSubtitle": "Ce lien vous a connecté. Définissez un nouveau mot de passe pour terminer.",
+    "resetSentTitle": "Vérifiez votre boîte mail",
+    "resetSentBody": "Si un compte existe pour cette adresse, un lien de réinitialisation est en route.",
+    "checkInboxTitle": "Confirmez votre email",
+    "checkInboxBody": "Nous vous avons envoyé un lien de confirmation. Ouvrez-le pour activer votre compte.",
+    "errors": {
+      "invalidCredentials": "Cette combinaison email / mot de passe est incorrecte.",
+      "invalidInput": "Veuillez vérifier les champs signalés.",
+      "signUpFailed": "Nous n'avons pas pu créer le compte. Veuillez réessayer.",
+      "resetFailed": "Nous n'avons pas pu mettre à jour le mot de passe. Demandez un nouveau lien.",
+      "sessionExpired": "Ce lien a expiré. Demandez-en un nouveau.",
+      "profileMissing": "Votre mot de passe est correct, mais ce compte n'est pas encore complètement configuré. Contactez SinCartagina Agency pour que nous le terminions.",
+      "unknown": "Une erreur est survenue. Veuillez réessayer.",
+      "rateLimited": "Trop de tentatives. Patientez quelques minutes et réessayez."
+    },
+    "showPassword": "Afficher le mot de passe",
+    "hidePassword": "Masquer le mot de passe"
+  },
+  "admin": {
+    "nav": {
+      "overview": "Vue d'ensemble",
+      "students": "Étudiants",
+      "applications": "Candidatures",
+      "documents": "Documents",
+      "letters": "Lettres d'admission",
+      "agencies": "Agences partenaires",
+      "programs": "Programmes",
+      "settings": "Paramètres",
+      "groups": {
+        "admissions": "Admissions",
+        "network": "Réseau",
+        "system": "Système",
+        "finance": "Finance"
+      },
+      "payments": "Paiements"
+    },
+    "title": "Administration",
+    "overviewSubtitle": "Toutes les candidatures, directes comme partenaires.",
+    "signOut": "Se déconnecter",
+    "programs": {
+      "title": "Programmes",
+      "subtitle": "Le catalogue proposé aux étudiants au moment de candidater. Un programme retiré reste visible sur les dossiers qui l'avaient déjà choisi.",
+      "add": "Ajouter un programme",
+      "edit": "Modifier",
+      "activate": "Publier",
+      "deactivate": "Retirer",
+      "cancel": "Annuler",
+      "save": "Enregistrer",
+      "create": "Créer le programme",
+      "createTitle": "Ajouter un programme",
+      "editTitle": "Modifier le programme",
+      "formHelp": "Les programmes publiés apparaissent sur la page d'accueil et dans le formulaire de candidature.",
+      "emptyTitle": "Aucun programme",
+      "emptyBody": "Les étudiants ne peuvent pas candidater tant qu'aucun programme n'est publié. Ajoutez le premier.",
+      "years": "{years} ans",
+      "columns": {
+        "program": "Programme",
+        "details": "Détails",
+        "applications": "Candidatures",
+        "status": "Statut",
+        "actions": "Actions",
+        "level": "Niveau"
+      },
+      "status": {
+        "active": "Publié",
+        "inactive": "Retiré"
+      },
+      "fields": {
+        "name": "Nom du programme",
+        "slug": "Identifiant",
+        "slugHint": "Apparaît dans les liens publics. Minuscules, chiffres et tirets.",
+        "description": "Description",
+        "degree": "Diplôme",
+        "duration": "Durée (années)",
+        "language": "Langue d'enseignement",
+        "position": "Ordre d’affichage",
+        "positionHint": "Les plus petits nombres apparaissent en premier sur la page d'accueil.",
+        "image": "Illustration",
+        "imageHint": "JPEG, PNG ou WebP, jusqu'à {max} Mo.",
+        "imageUrl": "Ou collez l'URL d'une image",
+        "active": "Publié",
+        "activeHint": "Les étudiants peuvent choisir ce programme. Le retirer le masque aux nouveaux candidats sans modifier les dossiers existants.",
+        "tuition": "Frais de scolarité",
+        "tuitionHint": "Affiché aux visiteurs sur la page d'accueil et sur /programs, et porté sur le reçu lorsqu'un étudiant paie.",
+        "currency": "Devise",
+        "level": "Niveau académique",
+        "levelNone": "Non classé",
+        "levelHint": "Issu du contrat d’inscription. Il détermine les frais par défaut.",
+        "speciality": "Spécialité",
+        "specialityHint": "La ligne « Speciality » du contrat. Laissez vide si le cursus n’en a pas.",
+        "companyFee": "Frais de dossier",
+        "companyFeeHint": "Une seule fois, première année uniquement.",
+        "companyFeeInherits": "Vide : hérite de {amount} du niveau.",
+        "tuitionInherits": "Vide : hérite de {amount} par an du niveau."
+      },
+      "errors": {
+        "invalidInput": "Vérifiez les champs et réessayez.",
+        "slugTaken": "Cet identifiant est déjà utilisé par un autre programme.",
+        "forbidden": "Vous n'avez pas la permission pour cela.",
+        "notFound": "Programme introuvable.",
+        "unsupportedImage": "Utilisez une image JPEG, PNG ou WebP.",
+        "imageTooLarge": "Cette image est trop volumineuse.",
+        "imageUploadFailed": "L'image n'a pas pu être téléversée. Le stockage n'est peut-être pas connecté.",
+        "unknown": "L'action n'a pas pu être effectuée.",
+        "tuitionRequired": "Choisissez un niveau académique ou saisissez des frais pour ce programme. Sans cela il n’a aucun prix et ne peut recevoir aucun paiement.",
+        "amountInvalid": "Saisissez un montant supérieur à zéro.",
+        "currencyInvalid": "Code devise à trois lettres, par exemple USD."
+      },
+      "searchPlaceholder": "Rechercher par nom, spécialité ou identifiant",
+      "noMatch": "Aucun programme ne correspond à ces filtres.",
+      "inherited": "(du niveau)",
+      "filters": {
+        "allLevels": "Tous les niveaux",
+        "noLevel": "Sans niveau",
+        "allStatuses": "Tous les statuts",
+        "clear": "Effacer"
+      },
+      "tariffs": {
+        "title": "Tarifs par niveau académique",
+        "subtitle": "Issus du contrat d’inscription. Les programmes en héritent sauf tarif propre.",
+        "show": "Afficher",
+        "hide": "Masquer",
+        "perYear": "par an",
+        "fee": "frais de dossier",
+        "notice": "Modifier un tarif n’affecte que les futurs comptes de paiement. Les soldes et les reçus déjà enregistrés sont des instantanés et ne sont jamais recalculés."
+      }
+    },
+    "signingOut": "Déconnexion…",
+    "agencies": {
+      "title": "Agences partenaires",
+      "subtitle": "Qui présente des étudiants à YCG, et qui peut actuellement se connecter.",
+      "searchPlaceholder": "Rechercher par nom, raison sociale ou e-mail de contact",
+      "add": "Ajouter une agence",
+      "edit": "Modifier",
+      "backToList": "Toutes les agences",
+      "emptyTitle": "Aucune agence ne correspond",
+      "emptyBody": "Ajustez les filtres, ou ajoutez l'agence si elle n'est pas encore enregistrée.",
+      "neverActive": "Aucune activité",
+      "noApplication": "Aucune candidature",
+      "contractUnsigned": "Non signé",
+      "createTitle": "Ajouter une agence partenaire",
+      "createHelp": "Enregistrez l'agence et ses conditions commerciales. L'accès s'accorde séparément.",
+      "createCta": "Créer l'agence",
+      "createPendingNotice": "L'agence est créée en attente. Personne chez elle ne pourra se connecter tant que vous ne l'aurez pas activée.",
+      "editTitle": "Modifier l'agence",
+      "editHelp": "Coordonnées et conditions commerciales. L'accès se modifie avec les boutons de statut.",
+      "saveChanges": "Enregistrer",
+      "viewAllStudents": "Tous les étudiants",
+      "viewAllApplications": "Toutes les candidatures",
+      "emptyStudentsTitle": "Aucun étudiant",
+      "emptyStudentsBody": "Cette agence n'a présenté personne.",
+      "emptyApplicationsTitle": "Aucune candidature",
+      "emptyApplicationsBody": "Les candidatures apparaissent ici au fur et à mesure que l'agence les dépose.",
+      "noDeleteNotice": "Une agence n'est jamais supprimée. Une agence suspendue conserve tous ses étudiants et candidatures, et peut être réactivée à tout moment.",
+      "columns": {
+        "agency": "Agence",
+        "country": "Pays",
+        "status": "Statut",
+        "students": "Étudiants",
+        "activeApplications": "Candidatures en cours",
+        "lastActivity": "Dernière activité"
+      },
+      "status": {
+        "pending": "En attente",
+        "active": "Active",
+        "suspended": "Suspendue"
+      },
+      "filters": {
+        "allStatuses": "Tous les statuts",
+        "allCountries": "Tous les pays",
+        "sort": "Trier",
+        "sortBy": {
+          "name": "Nom",
+          "newest": "Plus récentes",
+          "students": "Plus d'étudiants"
+        }
+      },
+      "kpi": {
+        "students": "Étudiants",
+        "inReview": "À l'examen",
+        "admitted": "Admis",
+        "documentsPending": "Documents en attente"
+      },
+      "sections": {
+        "students": "Étudiants récents",
+        "applications": "Candidatures récentes"
+      },
+      "fields": {
+        "name": "Nom commercial",
+        "legalName": "Raison sociale",
+        "legalNameHint": "Telle qu'elle figure au contrat. Souvent différente du nom commercial.",
+        "country": "Pays",
+        "countryHint": "Code à deux lettres, par ex. MA, NG, IN.",
+        "commission": "Commission",
+        "commissionHint": "Pourcentage des frais de scolarité. Visible des admins uniquement, jamais de l'agence.",
+        "contactEmail": "E-mail de contact",
+        "contactPhone": "Téléphone de contact",
+        "contractSignedAt": "Contrat signé le",
+        "contractHint": "Laissez vide tant que l'accord n'est pas signé.",
+        "created": "Ajoutée le",
+        "reference": "Référence de l'agence"
+      },
+      "accessNotice": {
+        "pending": "Cette agence est en attente. Ses utilisateurs ne peuvent pas se connecter tant que vous ne l'avez pas activée.",
+        "suspended": "Cette agence est suspendue. Ses utilisateurs ne peuvent pas se connecter, et aucune donnée n'a été supprimée."
+      },
+      "transition": {
+        "active": {
+          "action": "Activer",
+          "title": "Activer cette agence ?",
+          "description": "Toute l'équipe de {agency} pourra se connecter et travailler sur ses étudiants, dès sa prochaine requête.",
+          "cta": "Activer"
+        },
+        "suspended": {
+          "action": "Suspendre",
+          "title": "Suspendre cette agence ?",
+          "description": "Toute l'équipe de {agency} perd l'accès immédiatement. Les étudiants, candidatures et documents sont conservés, et vous pouvez réactiver à tout moment.",
+          "cta": "Suspendre"
+        },
+        "pending": {
+          "action": "Remettre en attente",
+          "title": "Remettre cette agence en attente ?",
+          "description": "Toute l'équipe de {agency} perd l'accès jusqu'à une nouvelle activation.",
+          "cta": "Remettre en attente"
+        }
+      },
+      "errors": {
+        "invalidInput": "Vérifiez les valeurs et réessayez.",
+        "forbidden": "Vous n'avez pas les droits nécessaires.",
+        "notFound": "Introuvable.",
+        "duplicateName": "Une agence portant ce nom existe déjà.",
+        "alreadyInStatus": "Cette agence est déjà dans cet état. Actualisez la page pour voir son statut actuel.",
+        "unknown": "Cette action n'a pas pu être effectuée."
+      },
+      "users": {
+        "sectionTitle": "Accès",
+        "sectionTitlePartner": "Qui a accès",
+        "unnamed": "Aucun nom enregistré",
+        "neverSignedIn": "Jamais connecté",
+        "remove": "Retirer",
+        "removeTitle": "Retirer l'accès de cette personne ?",
+        "removeDescription": "{person} ne pourra plus se connecter pour cette agence.",
+        "removeKeepsNotice": "Rien n'est supprimé. Le compte, son mot de passe, et tous les étudiants, candidatures et documents restent tels quels — vous pouvez redonner l'accès à tout moment.",
+        "removeCta": "Retirer l'accès",
+        "emptyTitle": "Personne ne peut encore se connecter",
+        "emptyBody": "Créez un compte pour donner l'accès à quelqu'un.",
+        "emptyBodyPartner": "Aucun collègue n'a encore accès à cette agence. Demandez à votre conseiller YCG d'en ajouter un.",
+        "columns": {
+          "person": "Personne",
+          "added": "Ajouté le",
+          "lastSignIn": "Dernière connexion",
+          "actions": "Actions"
+        },
+        "fields": {
+          "email": "Adresse e-mail",
+          "fullName": "Nom complet",
+          "emailCreateHint": "C'est l'adresse avec laquelle il ou elle se connectera.",
+          "password": "Mot de passe",
+          "confirmPassword": "Confirmer le mot de passe",
+          "passwordHint": "Au moins 8 caractères, avec une majuscule, une minuscule et un chiffre."
+        },
+        "errors": {
+          "invalidInput": "Vérifiez les valeurs et réessayez.",
+          "forbidden": "Vous n'avez pas les droits nécessaires.",
+          "userNotFound": "Ce compte n'existe plus. Actualisez la page.",
+          "agencyNotFound": "Cette agence n'existe plus. Actualisez la page.",
+          "alreadyMember": "Cette personne a déjà accès à cette agence.",
+          "notAPartner": "Ce compte n'a pas actuellement d'accès agence.",
+          "cannotDetachSelf": "Vous ne pouvez pas retirer votre propre accès depuis cet écran.",
+          "unknown": "Cette action n'a pas pu être effectuée.",
+          "accountsNotConfigured": "Ce serveur n'est pas configuré pour créer des comptes. Renseignez SUPABASE_SERVICE_ROLE_KEY puis redémarrez-le.",
+          "emailTaken": "Un compte utilise déjà cette adresse.",
+          "createFailed": "Le compte n'a pas pu être créé. Vérifiez l'adresse et réessayez.",
+          "cannotAttachAdmin": "Un administrateur ne peut pas être rattaché à une agence."
+        },
+        "createCta": "Créer un compte",
+        "createTitle": "Créer un compte partenaire",
+        "createBody": "Le compte pourra se connecter pour {agency} dès l'enregistrement.",
+        "createNotice": "C'est vous qui choisissez ce mot de passe : vous le connaîtrez donc. Transmettez-le directement au partenaire et demandez-lui de le changer après sa première connexion."
+      },
+      "pendingReview": "{count, plural, one {# agence s’est inscrite et attend votre validation.} other {# agences se sont inscrites et attendent votre validation.}}",
+      "reviewPending": "Les examiner"
+    }
+  },
+  "partner": {
+    "title": "Espace partenaire",
+    "dashboard": {
+      "title": "Vue d'ensemble",
+      "subtitle": "Vos étudiants, vos candidatures, vos documents en attente.",
+      "recentlyUpdated": "Candidatures récemment mises à jour",
+      "attention": "À traiter par vous",
+      "attentionCapped": "Calculé sur vos {limit} étudiants les plus récemment mis à jour."
+    },
+    "metrics": {
+      "myStudents": "Mes étudiants",
+      "applicationsInProgress": "Candidatures en cours",
+      "documentsPending": "Documents en attente",
+      "admitted": "Admis",
+      "needsAttention": "Nécessite votre attention",
+      "underReview": "Chez l'équipe des admissions"
+    },
+    "students": {
+      "title": "Mes étudiants",
+      "subtitle": "Les étudiants présentés par votre agence.",
+      "searchPlaceholder": "Rechercher par nom",
+      "backToList": "Retour aux étudiants",
+      "continueCta": "Continuer"
+    },
+    "applications": {
+      "title": "Candidatures",
+      "subtitle": "Toutes les candidatures présentées par votre agence.",
+      "searchPlaceholder": "Rechercher par étudiant ou référence"
+    },
+    "documents": {
+      "title": "Documents",
+      "subtitle": "L'état des documents de vos étudiants.",
+      "searchPlaceholder": "Rechercher par étudiant ou fichier",
+      "uploadNotice": "Les documents se téléversent depuis la fiche de l'étudiant. Ouvrez un étudiant pour ajouter un document ou remplacer celui qui a été refusé.",
+      "none": "Aucun",
+      "pendingSuffix": "en attente",
+      "rejectedSuffix": "refusé(s)",
+      "complete": "Complet",
+      "outstandingTitle": "En attente de votre part",
+      "outstandingCount": "{count, plural, =1 {1 document} other {# documents}}",
+      "outstandingMore": "{count, plural, =1 {1 autre non affiché} other {# autres non affichés}}",
+      "missingSuffix": "manquant(s)"
+    },
+    "empty": {
+      "studentsBody": "Les étudiants présentés par votre agence apparaîtront ici.",
+      "applicationsBody": "Les candidatures de vos étudiants apparaîtront ici.",
+      "documentsBody": "Les documents de vos étudiants apparaîtront ici."
+    },
+    "nav": {
+      "overview": "Vue d'ensemble",
+      "students": "Mes étudiants",
+      "applications": "Candidatures",
+      "documents": "Documents",
+      "settings": "Paramètres de l'agence",
+      "groups": {
+        "pipeline": "Pipeline",
+        "resources": "Ressources"
+      }
+    },
+    "access": {
+      "pending": {
+        "title": "Votre inscription est en cours d'examen",
+        "body": "{agency} est enregistrée et attend que notre équipe active le partenariat. D'ici là cet espace reste vide — rien ne manque et rien n'est cassé."
+      },
+      "suspended": {
+        "title": "L'accès est actuellement suspendu",
+        "body": "L'accès de {agency} a été suspendu. Vos étudiants, candidatures et documents sont tous conservés. Contactez votre conseiller YCG pour le rétablir."
+      }
+    },
+    "settings": {
+      "title": "Paramètres",
+      "subtitle": "Votre compte, votre agence, et qui d'autre peut se connecter.",
+      "save": "Enregistrer",
+      "saved": "Enregistré",
+      "agencyReadOnly": "Les informations de l'agence sont gérées par YCG. Contactez votre conseiller pour les modifier.",
+      "agencyUnavailable": "Les informations de votre agence ne sont pas disponibles tant que l'accès est en attente ou suspendu.",
+      "sections": {
+        "profile": "Votre compte",
+        "agency": "Votre agence"
+      },
+      "fields": {
+        "fullName": "Nom complet",
+        "phone": "Téléphone",
+        "email": "Adresse e-mail",
+        "emailHint": "Sert à vous connecter. Contactez votre conseiller YCG pour la modifier."
+      },
+      "errors": {
+        "invalidInput": "Vérifiez les champs signalés et réessayez.",
+        "failed": "Vos modifications n'ont pas pu être enregistrées. Réessayez.",
+        "mockMode": "Les modifications ne peuvent pas être enregistrées tant que l'application tourne sur des données de développement."
+      }
+    },
+    "intake": {
+      "title": "Inscrire un étudiant",
+      "subtitle": "Saisissez les informations et le dossier de l'étudiant. Il est rattaché à votre agence automatiquement.",
+      "cta": "Inscrire un étudiant",
+      "errors": {
+        "invalidInput": "Certaines informations sont manquantes ou incorrectes. Vérifiez le formulaire.",
+        "selectBackground": "Choisissez la situation académique de l'étudiant.",
+        "selectProgram": "Choisissez un programme.",
+        "emptyFile": "Ce fichier est vide. Sélectionnez à nouveau le document.",
+        "tooLarge": "Ce fichier dépasse {max} Mo.",
+        "totalTooLarge": "Les documents dépassent {max} Mo au total. Remplacez un fichier par un scan plus léger ou réduisez sa qualité.",
+        "unsupportedFile": "Utilisez un PDF ou une image (JPEG, PNG ou WebP).",
+        "unsupportedFileType": "Utilisez un PDF ou une image (JPEG, PNG ou WebP).",
+        "fileTooLarge": "Ce fichier dépasse {max} Mo.",
+        "documentsMissing": "Certains documents requis sont manquants.",
+        "passportInvalid": "Saisissez le numéro de passeport tel qu'il est imprimé — 6 à 12 lettres et chiffres.",
+        "programUnavailable": "Ce programme n'est plus ouvert aux candidatures.",
+        "storageUnavailable": "Les documents n’ont pas pu être enregistrés. Réessayez sous peu ou contactez-nous.",
+        "noAgency": "Votre compte n’est encore rattaché à aucune agence. Contactez SinCartagina Agency.",
+        "forbidden": "Votre agence n’est pas encore active : elle ne peut pas inscrire d’étudiants. Un administrateur examine les nouvelles agences.",
+        "notFound": "Cet étudiant ne figure pas dans la liste de votre agence.",
+        "uploadFailed": "Le document n’a pas pu être téléversé. Réessayez.",
+        "unknown": "La candidature n’a pas pu être envoyée. Réessayez."
+      },
+      "success": {
+        "title": "Étudiant inscrit",
+        "body": "La candidature est rattachée à votre agence et se trouve maintenant entre les mains de l'équipe admissions de SinCartagina Agency.",
+        "reference": "Référence de la candidature",
+        "step1": "Chaque document est vérifié. Tout document refusé vous revient avec le motif, sur la fiche de l'étudiant.",
+        "step2": "Une fois le dossier complet, un responsable des admissions l’examine et enregistre une décision.",
+        "step3": "Vous suivez chaque étape depuis votre tableau de bord.",
+        "openStudent": "Ouvrir la fiche",
+        "addAnother": "Inscrire un autre étudiant"
+      }
+    },
+    "dossier": {
+      "title": "Pièces du dossier",
+      "required": "Requis",
+      "optional": "Facultatif",
+      "missing": "Manquant",
+      "upload": "Téléverser",
+      "replace": "Remplacer",
+      "hint": "PDF ou image (JPEG, PNG, WebP), jusqu'à {max} Mo. Un remplacement remplace le fichier précédent ; la décision antérieure reste enregistrée.",
+      "approved": "Validés",
+      "pending": "En cours d’examen",
+      "rejected": "Refusés"
+    },
+    "nextAction": {
+      "replaceRejected": "{count, plural, =1 {1 document refusé — envoyez une nouvelle version} other {# documents refusés — envoyez de nouvelles versions}}",
+      "uploadMissing": "{count, plural, =1 {1 document requis manquant} other {# documents requis manquants}}",
+      "awaitingReview": "{count, plural, =0 {Chez l'équipe des admissions} =1 {1 document chez l'équipe des admissions} other {# documents chez l'équipe des admissions}}",
+      "awaitingSubmission": "Aucune candidature envoyée",
+      "admitted": "Admis — la lettre d'admission est en préparation",
+      "letterIssued": "Lettre d'admission émise",
+      "visaProcessing": "Visa en cours",
+      "arrived": "Arrivé",
+      "closedRejected": "Candidature refusée",
+      "closedWithdrawn": "Candidature retirée"
+    },
+    "columns": {
+      "nextAction": "Prochaine action"
+    }
+  },
+  "errors": {
+    "notFoundTitle": "Page introuvable",
+    "notFoundBody": "La page recherchée a été déplacée ou n'a jamais existé.",
+    "goHome": "Retour à l'accueil",
+    "genericTitle": "Une erreur est survenue",
+    "genericBody": "Une erreur inattendue s'est produite. Réessayez ou contactez-nous si le problème persiste.",
+    "retry": "Réessayer"
+  },
+  "crm": {
+    "mockNoticeTitle": "Données de développement.",
+    "mockNoticeBody": "Chaque enregistrement et chaque chiffre de cet écran provient de jeux de données locaux, pas d'une base de données. Rien ici ne constitue une affirmation sur SinCartagina Agency.",
+    "dashboard": {
+      "title": "Vue d'ensemble",
+      "subtitle": "Les opérations d'admission, étudiants directs et agences partenaires.",
+      "recentApplications": "Candidatures récentes",
+      "pipeline": "Portefeuille"
+    },
+    "students": {
+      "title": "Étudiants",
+      "subtitle": "Candidats directs et étudiants présentés par une agence.",
+      "searchPlaceholder": "Rechercher par nom, email, référence ou passeport",
+      "backToList": "Retour aux étudiants"
+    },
+    "metrics": {
+      "students": "Étudiants",
+      "applications": "Candidatures",
+      "pendingDocuments": "Documents en attente",
+      "pendingReviews": "En attente d'examen",
+      "letters": "Lettres d'admission",
+      "partners": "Agences partenaires"
+    },
+    "columns": {
+      "student": "Étudiant",
+      "source": "Origine",
+      "agency": "Agence",
+      "stage": "Étape",
+      "created": "Créé",
+      "updated": "Mis à jour",
+      "action": "Action",
+      "reference": "Référence",
+      "email": "Email",
+      "document": "Document",
+      "kind": "Type",
+      "status": "Statut",
+      "uploaded": "Déposé",
+      "review": "Examen",
+      "application": "Candidature",
+      "university": "Établissement",
+      "issued": "Émise",
+      "verification": "Vérification",
+      "documents": "Documents"
+    },
+    "filters": {
+      "allSources": "Toutes origines",
+      "allAgencies": "Toutes agences",
+      "allStages": "Toutes étapes",
+      "allStatuses": "Tous les statuts",
+      "allKinds": "Tous les types"
+    },
+    "actions": {
+      "open": "Ouvrir",
+      "viewAll": "Tout voir",
+      "clearFilters": "Effacer",
+      "review": "Examiner",
+      "approve": "Approuver",
+      "reject": "Refuser",
+      "confirmReject": "Refuser le document",
+      "cancel": "Annuler",
+      "menuFor": "Actions pour {name}",
+      "viewStudent": "Voir l'étudiant",
+      "openApplication": "Ouvrir la candidature",
+      "reviewDocuments": "Examiner les documents",
+      "openLetter": "Ouvrir la lettre",
+      "deleteStudent": "Supprimer définitivement"
+    },
+    "pagination": {
+      "showing": "Affichage {from}–{to} sur {total}",
+      "previous": "Précédent",
+      "next": "Suivant"
+    },
+    "source": {
+      "direct": "Direct",
+      "agency": "Agence"
+    },
+    "stage": {
+      "lead": "Prospect",
+      "documents_pending": "Documents en attente",
+      "under_review": "En cours d'examen",
+      "admitted": "Admis",
+      "letter_issued": "Lettre émise",
+      "visa_processing": "Visa en cours",
+      "arrived": "Arrivé",
+      "rejected": "Refusé",
+      "withdrawn": "Retiré"
+    },
+    "documentStatus": {
+      "pending": "En attente",
+      "approved": "Approuvé",
+      "rejected": "Refusé"
+    },
+    "documentKind": {
+      "passport": "Passeport",
+      "diploma": "Diplôme",
+      "transcript": "Relevé de notes",
+      "photo": "Photo",
+      "medical_certificate": "Certificat médical",
+      "contract": "Contrat",
+      "other": "Autre",
+      "baccalaureate": "Baccalauréat",
+      "university_records": "Dossier universitaire"
+    },
+    "detail": {
+      "personal": "Informations personnelles",
+      "application": "Candidature",
+      "documents": "Documents",
+      "timeline": "Chronologie",
+      "letter": "Lettre d'admission",
+      "phone": "Téléphone",
+      "nationality": "Nationalité",
+      "dateOfBirth": "Date de naissance",
+      "submitted": "Déposée",
+      "decided": "Décidée",
+      "academicYear": "Année académique",
+      "issued": "Émise",
+      "studentSummary": "Résumé étudiant",
+      "actions": "Actions",
+      "byAdmin": "par un administrateur",
+      "lifecycle": "Cycle de vie",
+      "documentInfo": "Document",
+      "fileSize": "Taille",
+      "fileType": "Type",
+      "reviewedAt": "Examiné le",
+      "city": "Ville",
+      "passportNumber": "Numéro de passeport"
+    },
+    "empty": {
+      "studentsTitle": "Aucun étudiant ne correspond",
+      "studentsBody": "Ajustez les filtres ou effacez-les pour tout voir.",
+      "applicationsTitle": "Aucune candidature",
+      "applicationsBody": "Les candidatures apparaissent ici dès qu'un étudiant est soumis.",
+      "documentsTitle": "Aucun document",
+      "documentsBody": "Les documents apparaissent ici dès que l'étudiant les dépose.",
+      "letterBody": "Aucune lettre d'admission n'a été émise pour cet étudiant.",
+      "timelineBody": "Aucune entrée dans la chronologie.",
+      "documentsFilterBody": "Aucun document ne correspond à ces filtres.",
+      "lettersTitle": "Aucune lettre",
+      "lettersBody": "Les lettres apparaissent ici dès qu'une candidature admise en a une de préparée.",
+      "studentsFilterBody": "Aucun étudiant ne correspond à ces filtres.",
+      "documentsStudentBody": "Aucun document n'a encore été déposé pour cet étudiant.",
+      "applicationsStudentBody": "Aucune candidature n'a encore été créée pour cet étudiant.",
+      "paymentsTitle": "Aucun dossier correspondant",
+      "paymentsBody": "Rien ne correspond à la recherche ou au filtre actuel."
+    },
+    "applications": {
+      "title": "Candidatures",
+      "subtitle": "Toutes les candidatures, directes comme partenaires.",
+      "searchPlaceholder": "Rechercher par étudiant ou référence",
+      "backToList": "Retour aux candidatures",
+      "openStudent": "Ouvrir la fiche étudiant",
+      "terminalStage": "Cette candidature est {stage}. Aucune transition n'est disponible.",
+      "pendingDocuments": "{count, plural, one {# document attend} other {# documents attendent}} un examen."
+    },
+    "documents": {
+      "title": "Documents",
+      "subtitle": "La file d'examen, tous étudiants confondus.",
+      "searchPlaceholder": "Rechercher par étudiant ou nom de fichier",
+      "rejectTitle": "Refuser ce document",
+      "rejectDescription": "Le motif est transmis à l'étudiant : indiquez quelque chose d'actionnable.",
+      "rejectReasonLabel": "Motif du refus",
+      "rejectReasonPlaceholder": "ex. Le haut de la page est coupé — merci de rescanner la page entière.",
+      "rejectReasonRequired": "Indiquez un motif d'au moins 10 caractères.",
+      "approvedLabel": "Approuvé",
+      "rejectedLabel": "Refusé",
+      "reviewedLabel": "Documents examinés",
+      "countPending": "{count} en attente",
+      "countRejected": "{count} refusé(s)",
+      "allReviewed": "Tous les documents déposés ont été examinés",
+      "review": "Examiner",
+      "none": "Aucun",
+      "pendingSuffix": "en attente",
+      "rejectedSuffix": "refusé(s)",
+      "complete": "Complet",
+      "backToList": "Retour aux documents"
+    },
+    "transitions": {
+      "lead": "Repasser en prospect",
+      "documents_pending": "Demander les documents",
+      "under_review": "Lancer l'examen",
+      "admitted": "Admettre",
+      "letter_issued": "Émettre la lettre",
+      "visa_processing": "Visa en cours",
+      "arrived": "Marquer arrivé",
+      "rejected": "Refuser",
+      "withdrawn": "Retirer"
+    },
+    "errors": {
+      "title": "Une erreur est survenue",
+      "body": "Cet écran n'a pas pu se charger. Réessayez ou revenez au tableau de bord.",
+      "retry": "Réessayer",
+      "generic": "Cette action n'a pas pu être effectuée.",
+      "invalidInput": "Vérifiez les valeurs et réessayez.",
+      "forbidden": "Vous n'avez pas les droits nécessaires.",
+      "notFound": "Introuvable.",
+      "invalidTransition": "Ce changement d'étape n'est pas autorisé ici.",
+      "programMissing": "Cette candidature n'est rattachée à aucun programme, il n'y a donc pas de montant à facturer.",
+      "tuitionMissing": "Ce programme n'a pas de tarif enregistré, aucun paiement ne peut donc être saisi. Renseignez-le d'abord dans Programmes.",
+      "reasonRequired": "Un refus nécessite un motif.",
+      "unknown": "Cette action n'a pas pu être effectuée.",
+      "notAdmitted": "Une lettre ne peut être préparée que pour une candidature admise.",
+      "alreadyExists": "Cette candidature possède déjà une lettre.",
+      "letterNotIssued": "Cette lettre n'a pas été émise.",
+      "emailNotConfigured": "L'envoi d'e-mails n'est pas configuré.",
+      "emailFailed": "Le message n'a pas pu être envoyé.",
+      "noRecipient": "Aucune adresse de destinataire enregistrée.",
+      "templateUnavailable": "Le modèle de lettre n'a pas pu être lu.",
+      "dossierIncomplete": "Le dossier est incomplet. Chaque document requis doit être approuvé avant l'admission.",
+      "notInAdmissionReview": "Ce dossier n'est pas à l'étape de la décision d'admission. Actualisez la page pour voir son état.",
+      "alreadySigned": "Cette signature est déjà enregistrée.",
+      "alreadySent": "Cette lettre est déjà marquée comme envoyée.",
+      "alreadyConfirmed": "Cette admission est déjà confirmée.",
+      "notSignedByYcg": "La lettre doit d'abord être signée par YCG.",
+      "notSignedByStudent": "L'étudiant n'a pas encore signé la lettre.",
+      "notSentToStudent": "La lettre n'a pas encore été envoyée à l'étudiant.",
+      "signedLetterMissing": "Joignez la lettre retournée par l'étudiant.",
+      "unsupportedFileType": "Utilisez un PDF ou une image, dans la limite de taille.",
+      "storageUnavailable": "Le stockage des documents n'est pas connecté : le fichier ne peut être ni enregistré ni lu.",
+      "confirmationMismatch": "Le nom ne correspond pas. Rien n'a été supprimé.",
+      "timelineProtected": "L'historique du dossier est protégé et n'a pas pu être supprimé. Appliquez les migrations de base de données en attente, puis réessayez.",
+      "stillReferenced": "Un élément référence encore cet étudiant : la suppression est impossible.",
+      "alreadyPaid": "Un paiement est déjà enregistré pour cette candidature.",
+      "admissionNotConfirmed": "L'admission doit être confirmée avant de pouvoir enregistrer un paiement.",
+      "alreadyGenerated": "Un contrat a déjà été généré pour ce dossier.",
+      "contractNotGenerated": "Il n'y a pas encore de contrat à signer. Générez-le d'abord.",
+      "signedContractMissing": "Joignez le contrat que l'étudiant a signé et retourné.",
+      "accountExists": "Les paiements sont déjà configurés pour ce dossier.",
+      "noAccount": "Configurez d'abord les paiements pour ce dossier.",
+      "amountInvalid": "Saisissez un montant supérieur à zéro.",
+      "currencyInvalid": "Utilisez un code de devise à trois lettres, par exemple EUR.",
+      "dateInvalid": "Saisissez une date valide.",
+      "exceedsBalance": "Ce montant dépasse le solde restant.",
+      "belowPaid": "Le total ne peut pas être inférieur à ce qui a déjà été reçu.",
+      "currencyLocked": "La devise ne peut plus changer dès qu'un paiement est enregistré.",
+      "concurrentPayment": "Quelqu'un a enregistré un paiement au même moment. Réessayez."
+    },
+    "letters": {
+      "title": "Lettres d'admission",
+      "subtitle": "Lettres préparées à partir des candidatures admises.",
+      "searchPlaceholder": "Rechercher par étudiant ou référence",
+      "backToList": "Retour aux lettres",
+      "openApplication": "Ouvrir la candidature",
+      "previewTitle": "Aperçu du document",
+      "previewNotice": "Voici à quoi ressemblera la lettre. La signature, le sceau et les détails du programme sont des emplacements réservés jusqu'à ce que le client fournisse les éléments officiels — ceci n'est pas un document signé.",
+      "university": "Établissement",
+      "institution": "Établissement",
+      "location": "Lieu",
+      "issuer": "Émis par",
+      "letterInfo": "Informations sur la lettre",
+      "revokedAt": "Révoquée",
+      "verification": "Vérification",
+      "verificationReference": "Référence de vérification",
+      "verificationNotice": "Cette référence figure dans le QR code de la lettre imprimée. Elle n'est affichée que sur cet écran. Toute personne la détenant peut consulter le statut de la lettre.",
+      "verificationPending": "Une référence de vérification est créée à l'émission de la lettre.",
+      "verificationRevoked": "La vérification a été retirée lors de la révocation de cette lettre.",
+      "verificationActive": "Active",
+      "verificationInactive": "—",
+      "openPublicPage": "Ouvrir la page publique",
+      "issue": "Émettre la lettre",
+      "revoke": "Révoquer la lettre",
+      "revokeTitle": "Révoquer cette lettre ?",
+      "revokeDescription": "La vérification cesse immédiatement de répondre. Toute personne scannant le QR code sera informée que le document n'est plus valide. Cette action est irréversible.",
+      "confirmRevoke": "Révoquer",
+      "revokedNotice": "Cette lettre a été révoquée. Aucune action supplémentaire n'est disponible.",
+      "preview": {
+        "issuer": "Représentant officiel",
+        "documentType": "Document de confirmation",
+        "title": "Confirmation d'admission",
+        "student": "Étudiant",
+        "nationality": "Nationalité",
+        "institution": "Établissement",
+        "location": "Lieu",
+        "notIssued": "Non émise",
+        "signatureArea": "Signature",
+        "signatory": "Signataire habilité — à fournir",
+        "sealArea": "Sceau officiel",
+        "sealCaption": "Sceau — à fournir",
+        "qrTitle": "QR code de vérification",
+        "qrCaption": "Scannez pour vérifier ce document",
+        "qrPending": "QR à l'émission",
+        "body": "Ce document confirme que le dossier d'admission référencé ci-dessus est détenu par SinCartagina Agency en sa qualité de représentant de l'établissement mentionné. Son statut actuel peut être consulté à tout moment au moyen de la référence de vérification.",
+        "placeholderNotice": "Les détails du programme, la formulation officielle et les références institutionnelles sont fournis par le client et ne figurent pas dans cet aperçu."
+      },
+      "verificationMeaning": "Une vérification réussie confirme uniquement que cette lettre est enregistrée dans le système et n'a pas été retirée. Il ne s'agit pas d'une signature électronique et cela ne constitue aucune revendication légale ou d'accréditation.",
+      "draftNotPublic": "Un brouillon n'est pas vérifiable publiquement. L'émission de la lettre crée sa référence de vérification.",
+      "revokedNotPublic": "Toute personne scannant le QR code est désormais informée que le document n'est plus valide. L'enregistrement est conservé.",
+      "view": {
+        "preview": "Aperçu du modèle",
+        "signed": "Document signé",
+        "signedNotice": "Le document retourné par l'étudiant, portant les deux signatures. C'est le fichier enregistré au dossier, pas un aperçu généré."
+      }
+    },
+    "letterStatus": {
+      "draft": "Brouillon",
+      "issued": "Émise",
+      "revoked": "Révoquée"
+    },
+    "letterWorkflow": {
+      "readyToGenerate": "L'admission est approuvée. Générez la lettre d'admission pour continuer.",
+      "notVerifiable": "Non vérifiable",
+      "pending": "En attente",
+      "signatures": "Signatures",
+      "ycg": "YCG",
+      "student": "Étudiant",
+      "signed": "Signé",
+      "notSigned": "Pas encore signé",
+      "bothSigned": "Les deux signatures sont au dossier. L'admission peut être confirmée.",
+      "sealCaption": "Le sceau officiel YCG, apposé parce que YCG a signé cette lettre. Un sceau et une signature scannés — pas une signature numérique.",
+      "returnedDocument": "Document retourné",
+      "openSigned": "Ouvrir la lettre signée",
+      "signedUnavailable": "La lettre signée est enregistrée, mais le fichier ne peut pas être ouvert ici. Le stockage des documents n'est pas connecté dans cet environnement : il n'y a rien à afficher derrière cet enregistrement.",
+      "openWorkspace": "Ouvrir l'espace de la lettre",
+      "step": {
+        "generated": "Lettre générée",
+        "ycgSigned": "Signée par YCG",
+        "sentToStudent": "Envoyée à l'étudiant",
+        "studentSigned": "Signée par l'étudiant",
+        "admissionConfirmed": "Admission confirmée"
+      },
+      "action": {
+        "generate": "Générer la lettre d'admission",
+        "signYcg": "Marquer comme signée par YCG",
+        "markSent": "Marquer comme envoyée à l'étudiant",
+        "recordSignature": "Enregistrer la signature de l'étudiant",
+        "confirm": "Confirmer l'admission"
+      },
+      "confirm": {
+        "generate": {
+          "title": "Générer la lettre d'admission ?",
+          "description": "La lettre est préparée à partir du modèle officiel puis émise, ce qui crée sa référence de vérification. L'étape suivante sera la signature YCG.",
+          "cta": "Générer la lettre"
+        },
+        "signYcg": {
+          "title": "Marquer cette lettre comme signée par YCG ?",
+          "description": "Le sceau officiel YCG est apposé sur la lettre à partir de ce moment. Il s'agit d'un sceau et d'une signature scannés, pas d'une signature numérique. L'étape suivante sera l'envoi à l'étudiant.",
+          "cta": "Marquer comme signée"
+        },
+        "markSent": {
+          "title": "Marquer cette lettre comme envoyée à l'étudiant ?",
+          "description": "Cela enregistre que la lettre signée a quitté YCG, quel que soit le mode de remise. Aucun e-mail n'est envoyé : aucun fournisseur de messagerie n'est configuré. Le dossier attend ensuite la signature de l'étudiant.",
+          "cta": "Marquer comme envoyée"
+        },
+        "recordSignature": {
+          "title": "Enregistrer la signature de l'étudiant ?",
+          "description": "Joignez la lettre retournée par l'étudiant. Le document est obligatoire : une signature sans document ne peut pas être vérifiée par la suite.",
+          "cta": "Enregistrer la signature"
+        },
+        "confirm": {
+          "title": "Confirmer cette admission ?",
+          "description": "Les deux signatures sont au dossier. La confirmation enregistre l'admission et ouvre la préparation du voyage.",
+          "cta": "Confirmer l'admission"
+        }
+      },
+      "uploadLabel": "Lettre d'admission signée",
+      "uploadHelp": "PDF ou image, jusqu'à {max} Mo.",
+      "uploadStorageNotice": "Le stockage des documents n'est pas connecté dans cet environnement. Le nom et le type du fichier sont enregistrés ; le fichier lui-même n'est pas conservé. Connecter le stockage le conservera et le rendra téléchargeable ici."
+    },
+    "priority": {
+      "title": "À traiter maintenant",
+      "subtitle": "Classé selon ce qui bloque la progression de l'étudiant",
+      "clearTitle": "Rien en attente",
+      "clearBody": "Tous les documents ont été examinés et aucune candidature n'attend de décision.",
+      "waitingSince": "en attente depuis le {date}",
+      "kind": {
+        "document_review": "Document à vérifier",
+        "document_rejected": "Document à remplacer",
+        "application_review": "Candidature à examiner",
+        "letter_draft": "Lettre à finaliser"
+      },
+      "action": {
+        "document_review": "Examiner",
+        "document_rejected": "Ouvrir",
+        "application_review": "Ouvrir",
+        "letter_draft": "Ouvrir"
+      }
+    },
+    "activity": {
+      "title": "Activité récente",
+      "empty": "Aucune activité pour le moment.",
+      "kind": {
+        "document_approved": "Document approuvé",
+        "document_rejected": "Document refusé",
+        "letter_issued": "Lettre émise",
+        "stage_changed": "Passée à {stage}",
+        "student_added": "Étudiant ajouté"
+      }
+    },
+    "pipeline": {
+      "inFlight": "{count} en cours"
+    },
+    "statusStrip": {
+      "noApplication": "Aucune candidature",
+      "noDocuments": "Aucun déposé",
+      "noLetter": "Non émise",
+      "noActivity": "Aucune activité",
+      "lastActivity": "Dernière activité",
+      "documentsWithPending": "{approved}/{total} approuvés · {pending} en attente",
+      "documentsSettled": "{approved}/{total} approuvés"
+    },
+    "letterSection": {
+      "noneTitle": "Aucune lettre d'admission",
+      "noneReady": "Cette candidature est admise — une lettre peut être préparée.",
+      "noneNotYet": "La lettre pourra être préparée une fois la candidature admise.",
+      "prepare": "Préparer une lettre",
+      "view": "Voir la lettre",
+      "verify": "Vérification"
+    },
+    "agencyContext": {
+      "directTitle": "Inscription directe",
+      "directBody": "Cet étudiant a postulé directement, sans agence partenaire.",
+      "view": "Toutes les agences",
+      "viewStudents": "Étudiants de l'agence"
+    },
+    "agencyStatus": {
+      "active": "Active",
+      "pending": "En attente",
+      "suspended": "Suspendue"
+    },
+    "stageProgress": {
+      "current": "Étape actuelle : {stage}",
+      "ended": "Cette candidature s'est terminée : {stage}."
+    },
+    "transitionDialog": {
+      "title": "Changer l'étape de la candidature ?",
+      "description": "Cette action enregistre un événement dans l'historique et met à jour le dossier de l'étudiant.",
+      "terminalWarning": "Cette action clôture la candidature. Elle est irréversible — il faudra créer une nouvelle candidature.",
+      "confirm": "Confirmer"
+    },
+    "timeline": {
+      "stage_changed": "Passée à {stage}",
+      "document_uploaded": "Document déposé",
+      "document_approved": "Document approuvé",
+      "document_rejected": "Document refusé",
+      "letter_prepared": "Lettre d'admission préparée",
+      "letter_issued": "Lettre d'admission émise",
+      "letter_revoked": "Lettre d'admission révoquée"
+    },
+    "viewer": {
+      "zoomIn": "Agrandir",
+      "zoomOut": "Réduire",
+      "rotate": "Pivoter",
+      "reset": "Réinitialiser",
+      "fullscreen": "Ouvrir en grand",
+      "pdfTitle": "Aperçu de {name}",
+      "imageAlt": "Aperçu de {name}",
+      "unavailableTitle": "Prévisualisation indisponible",
+      "noStorage": "Le fichier ne peut pas être affiché actuellement. Le stockage des documents n'est pas connecté dans cet environnement : il n'y a rien à afficher derrière cet enregistrement.",
+      "unsupportedType": "Ce type de fichier ne peut pas être prévisualisé dans le navigateur. Ouvrez-le en grand pour l'examiner.",
+      "loading": "Chargement du document…"
+    },
+    "reviewPanel": {
+      "title": "Vérification",
+      "checklistTitle": "Avant de décider",
+      "checklist": {
+        "legible": "Les informations d'identité sont lisibles",
+        "complete": "Le document est complet",
+        "consistent": "Les informations correspondent à la candidature",
+        "format": "Le format et la qualité sont acceptables"
+      },
+      "checklistNote": "Un rappel, pas une règle. Ces cases ne sont pas enregistrées et n'influencent pas la décision.",
+      "approve": "Approuver",
+      "reject": "Refuser",
+      "approveTitle": "Approuver ce document ?",
+      "approveDescription": "Il sera marqué comme approuvé et la progression des documents de l'étudiant sera mise à jour.",
+      "rejectTitle": "Refuser ce document ?",
+      "rejectDescription": "L'étudiant verra le motif indiqué et devra déposer un nouveau document.",
+      "reasonLabel": "Motif du refus",
+      "reasonPlaceholder": "Expliquez ce qui ne va pas afin que l'étudiant puisse corriger.",
+      "reasonHelp": "Au moins {min} caractères.",
+      "confirmApprove": "Approuver",
+      "confirmReject": "Refuser",
+      "recorded": "Décision enregistrée",
+      "reviewNext": "Examiner le document suivant",
+      "queueClear": "Aucun autre document en attente pour cet étudiant.",
+      "already": {
+        "approved": "Ce document a été approuvé.",
+        "rejected": "Ce document a été refusé.",
+        "pending": "En attente d'examen."
+      }
+    },
+    "rail": {
+      "title": "Documents de l'étudiant",
+      "position": "Document {index} sur {total}"
+    },
+    "delivery": {
+      "title": "Envoi & export",
+      "pdf": "Imprimer / PDF",
+      "docx": "Télécharger Word",
+      "email": "Envoyer à l'étudiant",
+      "pdfHint": "L'impression ouvre la lettre dans un nouvel onglet avec la boîte de dialogue d'impression. Choisissez « Enregistrer au format PDF » pour obtenir un fichier.",
+      "draftBlocked": "Cette lettre est encore un brouillon. Émettez-la avant de l'envoyer ou de l'exporter — un document non émis ne doit pas sortir du système.",
+      "revokedBlocked": "Cette lettre a été révoquée et ne peut plus être envoyée ni exportée.",
+      "notConfigured": "L'envoi d'e-mails n'est pas encore configuré. Ajoutez une clé de fournisseur d'e-mails transactionnels pour l'activer — rien n'est envoyé d'ici là.",
+      "noRecipient": "Aucune adresse e-mail n'est enregistrée pour cet étudiant.",
+      "confirmTitle": "Envoyer cette lettre par e-mail ?",
+      "confirmDescription": "La lettre est jointe au format Word et envoyée à l'adresse figurant sur la fiche de l'étudiant.",
+      "recipient": "Destinataire",
+      "attachmentNote": "Jointe au format Word",
+      "confirmSend": "Envoyer",
+      "sent": "E-mail envoyé",
+      "download": "Télécharger la lettre",
+      "bothAvailable": "Deux documents existent pour ce dossier. Choisir lequel évite d'envoyer le mauvais fichier à une institution.",
+      "pickTitle": "Quel document ?",
+      "pickDescription": "La lettre générée et la copie retournée par l'étudiant ne sont pas interchangeables.",
+      "pickGenerated": "Lettre signée par YCG",
+      "pickGeneratedHelp": "Générée depuis le modèle officiel, portant le sceau YCG. Format Word.",
+      "pickSigned": "Lettre signée par les deux parties",
+      "pickSignedHelp": "Le document retourné par l'étudiant."
+    },
+    "caseProgress": {
+      "current": "Étape actuelle : {stage}",
+      "ended": "Ce dossier s'est terminé : {stage}."
+    },
+    "caseHeader": {
+      "program": "Programme",
+      "destination": "Destination"
+    },
+    "caseSection": {
+      "admission": "Admission",
+      "caseStage": "Étape du dossier",
+      "letterAndSignatures": "Lettre et signatures",
+      "travel": "Voyage",
+      "payment": "Paiement",
+      "contract": "Contrat"
+    },
+    "travel": {
+      "notYet": "Le voyage s'ouvre une fois l'admission confirmée.",
+      "pending": "En attente",
+      "complete": "L'étudiant est arrivé. Le dossier est terminé.",
+      "step": {
+        "preparation": "Préparation du voyage",
+        "departed": "Parti",
+        "arrived": "Arrivé"
+      },
+      "action": {
+        "start_preparation": "Démarrer la préparation du voyage",
+        "depart": "Marquer comme parti",
+        "arrive": "Marquer comme arrivé"
+      },
+      "confirm": {
+        "start_preparation": {
+          "title": "Démarrer la préparation du voyage ?",
+          "description": "Cela ouvre la phase logistique d'une admission confirmée — visa, billets et arrivée.",
+          "cta": "Démarrer la préparation"
+        },
+        "depart": {
+          "title": "Marquer l'étudiant comme parti ?",
+          "description": "À enregistrer une fois que l'étudiant a effectivement voyagé. Le dossier attend ensuite l'arrivée.",
+          "cta": "Marquer comme parti"
+        },
+        "arrive": {
+          "title": "Marquer l'étudiant comme arrivé ?",
+          "description": "Cela clôt le dossier. Rien ne suit l'arrivée.",
+          "cta": "Marquer comme arrivé"
+        }
+      }
+    },
+    "admission": {
+      "education": "Parcours académique",
+      "program": "Programme",
+      "decision": "Décision",
+      "decidedOn": "Décidé le {date}",
+      "dossierComplete": "Tous les documents requis sont approuvés. Le dossier permet de décider.",
+      "dossierIncomplete": "{count, plural, one {# document requis n'est pas encore approuvé} other {# documents requis ne sont pas encore approuvés}}. Aucune admission n'est possible tant que le dossier est incomplet.",
+      "informationRequested": "Informations demandées",
+      "programActive": "Ouvert",
+      "programInactive": "Non ouvert",
+      "programYears": "{years} ans",
+      "programUnknown": "Aucun programme n'est rattaché à cette candidature.",
+      "admit": "Admettre",
+      "reject": "Refuser",
+      "requestInformation": "Demander des informations",
+      "admitBlocked": "L'admission reste indisponible tant que chaque document requis n'est pas approuvé.",
+      "admitTitle": "Admettre cet étudiant ?",
+      "admitDescription": "Cet étudiant sera admis et l'étape suivante sera la préparation de la lettre d'admission.",
+      "confirmAdmit": "Admettre l'étudiant",
+      "rejectTitle": "Refuser cette candidature ?",
+      "rejectDescription": "Le refus est définitif. Le dossier se termine ici et ne peut pas être rouvert — il faudrait créer une nouvelle candidature. Le motif est conservé au dossier.",
+      "confirmReject": "Refuser la candidature",
+      "rejectReasonLabel": "Motif du refus",
+      "rejectReasonPlaceholder": "Expliquez le fondement de la décision. Il est enregistré au dossier.",
+      "requestTitle": "Demander des informations complémentaires ?",
+      "requestDescription": "Le dossier reste ouvert et revient dans la file d'admission dès que l'étudiant fournit ce qui est demandé. Ce n'est pas un refus.",
+      "confirmRequest": "Demander les informations",
+      "requestNoteLabel": "Ce qui est nécessaire",
+      "requestNotePlaceholder": "ex. Une traduction certifiée du diplôme.",
+      "reasonHelp": "Au moins {min} caractères.",
+      "posture": {
+        "open": "Le dossier a été examiné. Enregistrez la décision d'admission.",
+        "tooEarly": "La décision d'admission s'ouvre lorsque chaque document requis est approuvé et que le dossier passe en examen d'admission.",
+        "admitted": "La décision d'admission a été enregistrée. Le dossier est passé à la lettre d'admission.",
+        "rejected": "Cette candidature a été refusée. Le dossier est clos.",
+        "waiting": "Des informations complémentaires ont été demandées. Le dossier revient ici dès que l'étudiant répond.",
+        "closed": "Ce dossier a été retiré. Aucune décision d'admission ne s'applique."
+      },
+      "unavailable": {
+        "open": "Aucune candidature n'existe pour cet étudiant : il n'y a rien à décider.",
+        "tooEarly": "Aucune décision ne peut encore être enregistrée.",
+        "admitted": "La décision est prise. Les étapes suivantes se déroulent sur la lettre d'admission.",
+        "rejected": "Aucune action n'est disponible sur un dossier refusé.",
+        "waiting": "La décision reprend à la réception des informations demandées.",
+        "closed": "Aucune action n'est disponible sur un dossier retiré."
+      },
+      "startReview": "Démarrer l'examen d'admission"
+    },
+    "educationBackground": {
+      "first_year": "Première année",
+      "transfer": "Étudiant en transfert",
+      "first_yearHelp": "Entrée en première année. Passeport, photo et diplôme sont requis.",
+      "transferHelp": "Poursuite d’un cursus commencé ailleurs. Le relevé de notes et le dossier universitaire précédent sont requis en plus."
+    },
+    "caseAction": {
+      "heading": "Action suivante",
+      "awaitingApplication": "En attente de la candidature de l'étudiant.",
+      "startDocumentReview": "La candidature est arrivée. Commencez l'examen du dossier.",
+      "reviewDocuments": "{count} document(s) à examiner.",
+      "awaitingReplacement": "{count} document(s) refusé(s) — en attente de remplacement.",
+      "awaitingDocuments": "{count} document(s) requis n'ont pas encore été déposés.",
+      "awaitingInformation": "Des informations complémentaires ont été demandées à l'étudiant.",
+      "startAdmissionReview": "Tous les documents requis sont approuvés. Lancez l'examen de l'admission.",
+      "decideAdmission": "Le dossier est complet. Enregistrez la décision d'admission.",
+      "generateLetter": "Admission approuvée. Générez la lettre d'admission.",
+      "signLetter": "La lettre est prête pour la signature YCG.",
+      "awaitingStudentSignature": "En attente du retour de la lettre signée par l'étudiant.",
+      "confirmAdmission": "La lettre signée a été reçue. Confirmez l'admission.",
+      "startTravel": "Contrat confirmé. Démarrez la préparation du voyage.",
+      "travelInProgress": "La préparation du voyage est en cours.",
+      "awaitingArrival": "En attente de l'arrivée de l'étudiant.",
+      "caseComplete": "Ce dossier est terminé.",
+      "caseRejected": "Ce dossier a été refusé.",
+      "caseWithdrawn": "Ce dossier a été retiré.",
+      "cta": {
+        "startDocumentReview": "Examiner le dossier",
+        "reviewDocuments": "Examiner les documents",
+        "startAdmissionReview": "Examiner l'admission",
+        "decideAdmission": "Enregistrer la décision",
+        "generateLetter": "Générer la lettre",
+        "signLetter": "Marquer comme signée par YCG",
+        "confirmAdmission": "Confirmer l'admission",
+        "startTravel": "Ouvrir le voyage",
+        "sendLetterToStudent": "Ouvrir la lettre",
+        "recordStudentSignature": "Téléverser la lettre signée",
+        "markDeparture": "Marquer comme parti",
+        "generateContract": "Générer le contrat",
+        "signContract": "Enregistrer la signature",
+        "sendContractToStudent": "Marquer comme envoyé",
+        "recordContractSignature": "Enregistrer la signature",
+        "confirmContract": "Confirmer le contrat"
+      },
+      "sendLetterToStudent": "La lettre est signée par YCG. Envoyez-la à l'étudiant.",
+      "recordStudentSignature": "La lettre est chez l'étudiant. Enregistrez la copie signée à son retour.",
+      "markDeparture": "La préparation du voyage est en cours. Enregistrez le départ dès que l'étudiant voyage.",
+      "generateContract": "Admission confirmée. Établissez le contrat d'inscription.",
+      "signContract": "Contrat généré. Enregistrez la signature de YCG.",
+      "sendContractToStudent": "Signé par YCG. Envoyez le contrat à l'étudiant.",
+      "recordContractSignature": "Le contrat est chez l'étudiant. Enregistrez l'exemplaire signé à son retour.",
+      "confirmContract": "L'étudiant a signé. Vérifiez le contrat retourné et confirmez-le."
+    },
+    "dossier": {
+      "title": "Dossier",
+      "nothingUploaded": "Aucun document déposé",
+      "nothingUploadedBody": "Rien n'a encore été soumis pour cet étudiant.",
+      "selectDocument": "Sélectionnez un document pour l'examiner.",
+      "summary": "{uploaded} déposé(s) · {approved}/{required} approuvé(s) · {pending} en attente",
+      "approvedOf": "{approved} sur {required} approuvés",
+      "status": {
+        "approved": "Approuvé",
+        "pending": "En attente d'examen",
+        "rejected": "Refusé",
+        "missing": "Manquant"
+      }
+    },
+    "caseActions": {
+      "menu": "Actions du dossier",
+      "contactStudent": "Contacter l'étudiant",
+      "downloadDossier": "Télécharger le dossier complet",
+      "dossierTitle": "Dossier complet",
+      "dossierUnavailable": "L'archive n'a pas pu être produite. Au moins un document n'a pas de fichier derrière lui — le stockage des documents n'est pas connecté dans cet environnement. Aucun dossier partiel n'est produit : un dossier qui paraît complet sans l'être est pire que pas de dossier du tout.",
+      "dossierContents": "L'archive contiendra",
+      "dossierDescription": "Une archive contenant la fiche étudiant, la candidature, tous les documents au dossier et la lettre d'admission, dans un ordre fixe.",
+      "dossierDownload": "Télécharger l'archive"
+    },
+    "caseStage": {
+      "new_lead": "Nouveau contact",
+      "application_submitted": "Candidature soumise",
+      "document_review": "Documents en cours d'examen",
+      "additional_information_required": "Informations complémentaires requises",
+      "documents_validated": "Documents validés",
+      "admission_review": "Examen de l'admission",
+      "admitted": "Admis",
+      "letter_generated": "Lettre générée",
+      "ycg_signed": "Signée par YCG",
+      "waiting_student_signature": "En attente de la signature de l'étudiant",
+      "student_signed": "Signée par l'étudiant",
+      "admission_confirmed": "Admission confirmée",
+      "contract_generated": "Contrat généré",
+      "contract_ycg_signed": "Contrat signé par YCG",
+      "contract_sent_to_student": "Contrat chez l'étudiant",
+      "contract_student_signed": "Contrat signé par l'étudiant",
+      "contract_confirmed": "Contrat confirmé",
+      "travel_preparation": "Préparation du voyage",
+      "travel": "Voyage",
+      "completed": "Terminé",
+      "rejected": "Refusé",
+      "withdrawn": "Retiré"
+    },
+    "caseMilestone": {
+      "application": "Candidature",
+      "documents": "Documents",
+      "admission": "Admission",
+      "letter": "Lettre",
+      "signed": "Signée",
+      "travel": "Voyage",
+      "contract": "Contrat"
+    },
+    "deleteStudent": {
+      "title": "Supprimer définitivement cet étudiant ?",
+      "description": "Cela efface l'étudiant et tout son dossier de la base de données et du stockage des documents. C'est irréversible. Rien d'autre ne se supprime dans ce produit — un programme se retire, une lettre se révoque, une candidature se refuse — réservez donc ceci à un doublon, un enregistrement de test, ou une demande d'effacement.",
+      "removes": "Seront effacés",
+      "itemApplication": "La candidature et sa référence",
+      "itemDocuments": "Tous les documents déposés, y compris les fichiers eux-mêmes",
+      "itemLetters": "Toute lettre d'admission, signée ou non, et sa vérification",
+      "itemTimeline": "L’historique complet du dossier",
+      "confirmLabel": "Saisissez {name} pour confirmer",
+      "confirm": "Supprimer définitivement"
+    },
+    "payment": {
+      "heading": "Paiements",
+      "noApplication": "Cet étudiant n'a pas de dossier, il n'y a donc rien à facturer.",
+      "notConfiguredTitle": "Aucun montant convenu",
+      "notConfiguredBody": "Définissez le montant total dû par cet étudiant pour commencer à y enregistrer des paiements. Vous pourrez le corriger ensuite, à condition qu'il reste supérieur ou égal à ce qui a déjà été reçu.",
+      "totalDue": "Montant total dû",
+      "totalPaid": "Total réglé",
+      "remaining": "Solde restant",
+      "lastPayment": "Dernier paiement",
+      "history": "Historique des paiements",
+      "countPayments": "{count, plural, one {# paiement} other {# paiements}}",
+      "noPaymentsYet": "Rien n'a encore été reçu.",
+      "settledNotice": "Intégralement réglé. Plus rien n'est dû sur ce dossier.",
+      "viewAll": "Voir tous les paiements",
+      "openLedger": "Ouvrir dans Paiements",
+      "openReceiptFor": "Ouvrir le reçu {number}",
+      "downloadReceiptFor": "Télécharger le reçu {number}",
+      "methodLabel": "Comment le paiement est-il arrivé ?",
+      "referenceLabel": "Votre référence (facultatif)",
+      "referenceHint": "Un numéro de chèque ou un identifiant de virement. Imprimé sur le reçu s'il est renseigné.",
+      "methods": {
+        "cash": "Espèces",
+        "check": "Chèque",
+        "credit_card": "Carte bancaire",
+        "money_order": "Mandat"
+      },
+      "action": {
+        "setUp": "Configurer les paiements",
+        "edit": "Modifier le montant",
+        "record": "Enregistrer un paiement"
+      },
+      "field": {
+        "totalDue": "Montant total dû",
+        "totalDueHint": "Prérempli d'après le prix du programme. Modifiez-le si le total de cet étudiant diffère.",
+        "currency": "Devise",
+        "amount": "Montant reçu",
+        "remainingHint": "{amount} restant sur ce compte.",
+        "paidOn": "Date de réception",
+        "paidOnHint": "Le jour où l'argent est arrivé, qui peut être antérieur à aujourd'hui."
+      },
+      "dialog": {
+        "setUp": {
+          "title": "Configurer les paiements ?",
+          "description": "Enregistre le montant total dû par cet étudiant. Les paiements y sont ensuite imputés un par un, et le solde suit automatiquement.",
+          "cta": "Définir le montant"
+        },
+        "edit": {
+          "title": "Modifier le montant dû ?",
+          "description": "Corrige le montant convenu. Il ne peut pas descendre sous ce qui a déjà été reçu, et la devise est figée dès qu'un paiement existe.",
+          "cta": "Enregistrer le montant"
+        },
+        "record": {
+          "title": "Enregistrer ce paiement ?",
+          "description": "Ajoute un paiement à l'historique de cet étudiant et émet un reçu de ce montant. L'historique des paiements n'est pas modifiable ensuite.",
+          "cta": "Enregistrer"
+        }
+      },
+      "prompt": {
+        "setUp": "Aucun montant de paiement n'a encore été convenu pour cet étudiant.",
+        "record": "{amount} restent dus sur le compte de cet étudiant.",
+        "settled": "Intégralement réglé. Plus rien n'est dû.",
+        "cta": {
+          "setUp": "Configurer les paiements",
+          "record": "Enregistrer un paiement"
+        }
+      }
+    },
+    "contract": {
+      "notYet": "Pas encore de contrat. Il est établi une fois l'admission confirmée sur la lettre signée.",
+      "pending": "Pas encore",
+      "agreementNumber": "Contrat n° {reference}",
+      "signatures": "Signatures",
+      "ycg": "YCG",
+      "student": "Étudiant",
+      "signed": "Signé",
+      "notSigned": "Pas encore signé",
+      "bothSigned": "Les deux signatures sont au dossier. Le contrat peut être confirmé.",
+      "document": "Contrat",
+      "openContract": "Ouvrir le contrat",
+      "downloadPdf": "Télécharger le PDF",
+      "returnedDocument": "Document retourné",
+      "openSigned": "Ouvrir le contrat signé",
+      "signedUnavailable": "Le contrat signé est enregistré, mais le fichier ne peut pas être ouvert ici. Le stockage des documents n'est pas connecté dans cet environnement : il n'y a rien à afficher derrière cet enregistrement.",
+      "uploadLabel": "Contrat signé",
+      "uploadHelp": "PDF ou image, jusqu'à {max} Mo.",
+      "uploadStorageNotice": "Le stockage des documents n'est pas connecté dans cet environnement. Le nom et le type du fichier sont enregistrés ; le fichier lui-même n'est pas conservé. Connecter le stockage le conservera et le rendra téléchargeable ici.",
+      "guidance": {
+        "admissionConfirmed": "Admission confirmée. Générez le contrat pour poursuivre le dossier de l'étudiant.",
+        "generated": "Contrat généré, prêt pour la signature de YCG.",
+        "ycgSigned": "Contrat signé par YCG. Envoyez-le à l'étudiant et enregistrez la date d'envoi.",
+        "sentToStudent": "Le contrat est chez l'étudiant. Enregistrez l'exemplaire signé dès son retour.",
+        "studentSigned": "Le contrat signé a été reçu. Confirmez-le pour ouvrir la préparation du voyage.",
+        "confirmed": "Contrat confirmé. L'étudiant peut maintenant entrer en préparation de voyage."
+      },
+      "step": {
+        "generated": "Contrat généré",
+        "ycgSigned": "Signé par YCG",
+        "sentToStudent": "Envoyé à l'étudiant",
+        "studentSigned": "Signé par l'étudiant",
+        "confirmed": "Contrat confirmé"
+      },
+      "action": {
+        "generate": "Générer le contrat",
+        "sign_ycg": "Marquer comme signé par YCG",
+        "mark_sent": "Marquer comme envoyé à l'étudiant",
+        "record_student_signature": "Téléverser le contrat signé",
+        "confirm": "Confirmer le contrat"
+      },
+      "confirm": {
+        "generate": {
+          "title": "Générer le contrat ?",
+          "description": "Établit le contrat d'inscription de ce dossier et fixe sa date et son numéro. L'étape suivante est la signature de YCG.",
+          "cta": "Générer"
+        },
+        "sign_ycg": {
+          "title": "Enregistrer la signature de YCG ?",
+          "description": "Confirme que YCG a signé le contrat. Il peut ensuite être remis à l'étudiant.",
+          "cta": "Enregistrer la signature"
+        },
+        "mark_sent": {
+          "title": "Marquer le contrat comme envoyé ?",
+          "description": "Enregistre que le contrat signé a quitté YCG — par e-mail, en main propre ou par coursier. Rien n'est envoyé depuis cet écran.",
+          "cta": "Marquer comme envoyé"
+        },
+        "record_student_signature": {
+          "title": "Enregistrer la signature de l'étudiant ?",
+          "description": "Joignez le contrat que l'étudiant a signé et retourné. Le fichier est obligatoire : une signature sans document n'est pas enregistrée.",
+          "cta": "Enregistrer la signature"
+        },
+        "confirm": {
+          "title": "Confirmer le contrat ?",
+          "description": "Les deux parties ont signé et vous avez vérifié l'exemplaire retourné. Cela ouvre la préparation du voyage et ne peut pas être annulé depuis cet écran.",
+          "cta": "Confirmer"
+        }
+      }
+    },
+    "paymentStatus": {
+      "notConfigured": "Non configuré",
+      "unpaid": "Aucun paiement",
+      "partial": "Partiellement réglé",
+      "paid": "Intégralement réglé"
+    },
+    "payments": {
+      "title": "Paiements",
+      "subtitle": "Qui doit quoi, et ce qui est arrivé.",
+      "searchPlaceholder": "Rechercher par étudiant ou référence",
+      "mixedCurrencies": "Les comptes sont tenus dans plusieurs devises ; aucun total combiné n'est affiché. Chaque ligne affiche le sien."
+    }
+  },
+  "apply": {
+    "title": "Candidater pour étudier en Chine",
+    "subtitle": "Une seule candidature. Dites-nous qui vous êtes, choisissez votre programme et joignez vos documents — SinCartagina Agency examine l’ensemble et vous accompagne jusqu’au bout.",
+    "steps": {
+      "personal": "Vos informations",
+      "program": "Programme",
+      "documents": "Documents",
+      "review": "Vérification"
+    },
+    "nav": {
+      "back": "Retour",
+      "next": "Continuer",
+      "submit": "Envoyer la candidature"
+    },
+    "personal": {
+      "title": "Vos informations",
+      "help": "Elles nous servent à vous contacter au sujet de votre candidature. Rien n’est publié.",
+      "fullName": "Nom complet",
+      "email": "Adresse e-mail",
+      "phone": "Numéro de téléphone",
+      "nationality": "Nationalité",
+      "city": "Ville",
+      "cityHint": "La ville où vous résidez actuellement.",
+      "dialCode": "Indicatif du pays",
+      "dialCodePlaceholder": "Indicatif",
+      "phonePlaceholder": "Suite de votre numéro",
+      "nationalityPlaceholder": "Choisissez votre nationalité",
+      "dateOfBirth": "Date de naissance",
+      "dateOfBirthHint": "Telle qu'elle figure sur votre passeport. Elle est imprimée sur votre lettre d'admission.",
+      "searchCountry": "Rechercher un pays…",
+      "noCountry": "Aucun pays ne correspond.",
+      "passportNumber": "Numéro de passeport",
+      "passportNumberHint": "Tel qu’imprimé sur votre passeport. Lettres et chiffres uniquement — il est reporté sur votre lettre d’admission."
+    },
+    "program": {
+      "title": "Parcours et programme",
+      "backgroundLabel": "Votre situation académique",
+      "backgroundHelp": "Elle détermine les documents que nous vous demandons.",
+      "programLabel": "Programme",
+      "noPrograms": "Aucun programme n'est ouvert aux candidatures pour le moment. Revenez bientôt.",
+      "years": "{years} ans",
+      "programPlaceholder": "Choisissez un programme",
+      "searchProgram": "Rechercher un programme…",
+      "noMatch": "Aucun programme ne correspond.",
+      "levelLabel": "Niveau académique",
+      "specialityLabel": "Spécialité"
+    },
+    "documents": {
+      "title": "Vos documents",
+      "help": "PDF ou image, jusqu’à {max} Mo chacun. Des scans nets sont examinés plus vite.",
+      "required": "Requis",
+      "optional": "Facultatif",
+      "choose": "Choisir un fichier",
+      "replace": "Remplacer",
+      "remove": "Retirer",
+      "total": "Joint pour le moment : {size} Mo sur {max} Mo."
+    },
+    "review": {
+      "title": "Vérifier et envoyer",
+      "documents": "Documents",
+      "missing": "Encore nécessaire",
+      "blocked": "Joignez les documents suivants avant d’envoyer : {documents}."
+    },
+    "success": {
+      "title": "Candidature envoyée",
+      "body": "Merci. Votre candidature a bien été reçue et se trouve maintenant entre les mains de l'équipe admissions de SinCartagina Agency.",
+      "reference": "Votre référence de candidature",
+      "step1": "Nous vérifions chacun de vos documents et vous contactons si l’un d’eux doit être remplacé.",
+      "step2": "Une fois votre dossier complet, un responsable des admissions l’examine et enregistre une décision.",
+      "step3": "Si vous êtes admis, nous préparons votre lettre d'admission officielle et vous accompagnons jusqu'à l'arrivée.",
+      "backHome": "Retour au site"
+    },
+    "errors": {
+      "invalidInput": "Certaines informations sont manquantes ou incorrectes. Vérifiez le formulaire.",
+      "selectBackground": "Choisissez votre situation académique.",
+      "selectProgram": "Choisissez un programme.",
+      "emptyFile": "Ce fichier est vide. Sélectionnez à nouveau le document.",
+      "tooLarge": "Ce fichier dépasse {max} Mo.",
+      "unsupportedFile": "Utilisez un PDF ou une image (JPEG, PNG ou WebP).",
+      "documentsMissing": "Certains documents requis sont manquants.",
+      "passportInvalid": "Saisissez votre numéro de passeport tel qu'il est imprimé — 6 à 12 lettres et chiffres.",
+      "programUnavailable": "Ce programme n'est plus ouvert aux candidatures.",
+      "storageUnavailable": "Vos documents n’ont pas pu être enregistrés. Réessayez sous peu ou contactez-nous.",
+      "unknown": "Votre candidature n’a pas pu être envoyée. Réessayez.",
+      "totalTooLarge": "Vos documents dépassent {max} Mo au total. Remplacez un fichier par un scan plus léger ou réduisez sa qualité."
+    }
+  },
+  "search": {
+    "placeholder": "Rechercher des étudiants",
+    "clear": "Effacer la recherche",
+    "loading": "Recherche…",
+    "empty": "Aucun étudiant trouvé",
+    "count": "{count, plural, =0 {Aucun résultat} =1 {1 résultat} other {# résultats}}",
+    "matched": {
+      "name": "nom",
+      "email": "e-mail",
+      "reference": "référence",
+      "passport": "passeport"
+    },
+    "errors": {
+      "unavailable": "La recherche est indisponible pour le moment."
+    }
+  },
+  "notifications": {
+    "bell": "Notifications",
+    "bellWithCount": "{count, plural, =1 {Notifications, 1 non lue} other {Notifications, # non lues}}",
+    "title": "Notifications",
+    "markAll": "Tout marquer comme lu",
+    "unread": "Non lue",
+    "loading": "Chargement…",
+    "emptyTitle": "Rien de nouveau",
+    "emptyBody": "Les candidatures, les décisions sur les documents et les étapes des dossiers apparaissent ici.",
+    "errors": {
+      "unavailable": "Les notifications sont indisponibles pour le moment."
+    },
+    "types": {
+      "application_submitted": {
+        "title": "Nouvelle candidature — {studentName}",
+        "body": "{reference} · déposée par {agencyName}"
+      },
+      "document_uploaded": {
+        "title": "Document ajouté — {studentName}",
+        "body": "{documentKind} · {reference}"
+      },
+      "document_approved": {
+        "title": "Document validé — {studentName}",
+        "body": "{documentKind} a été accepté. Rien à faire."
+      },
+      "document_rejected": {
+        "title": "Document refusé — {studentName}",
+        "body": "{documentKind} : {reason} — envoyez une nouvelle version."
+      },
+      "application_stage_changed": {
+        "title": "{studentName} — dossier mis à jour",
+        "body": "{reference} · {stage}"
+      },
+      "agency_status_changed": {
+        "title": "Votre agence est désormais {status}",
+        "body": "{agencyName}"
+      }
+    }
+  }
+}

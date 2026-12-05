@@ -1,0 +1,14 @@
+export { Hero } from './hero';
+export { TrustBar } from './trust-bar';
+export { RepresentativeSection } from './representative-section';
+export { WhySection } from './why-section';
+export { JourneySection } from './journey-section';
+export { CommitmentsSection } from './commitments-section';
+export { MetricsSection } from './metrics-section';
+export { ProgramsSection } from './programs-section';
+export { CampusSection } from './campus-section';
+export { DestinationsSection } from './destinations-section';
+export { TestimonialsSection } from './testimonials-section';
+export { PartnersSection } from './partners-section';
+export { FaqSection } from './faq-section';
+export { CtaSection } from './cta-section';
